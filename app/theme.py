@@ -48,6 +48,7 @@ CSS = f"""
   --ink: #18233F;
   --ink-soft: #4C5775;
   --rule: #C6CFDF;
+  --line: #8E9AB5;  /* timeline: darker than --rule so it reads on paper */
   --prohibited: #A3132A;
   --high: #B4570A;
   --limited: #2A62B8;
@@ -149,7 +150,7 @@ CSS = f"""
 /* ---- Reasoning timeline ---------------------------------------------- */
 [class*="st-key-step-"] {{
   position: relative;
-  border-left: 2px solid var(--rule);
+  border-left: 2px solid var(--line);
   margin-left: 13px;
   padding: 0 0 1.4rem 1.6rem;
 }}
@@ -205,6 +206,20 @@ CSS = f"""
 
 /* ---- Widgets --------------------------------------------------------- */
 .stApp [data-testid="stExpander"] details {{ border-color: var(--rule); background: #fff; }}
+/* "Provisions reviewed in this step": a quiet text link, not a button */
+[class*="st-key-step-"] [data-testid="stPopover"] button {{
+  border: none;
+  background: transparent;
+  padding: 0;
+  min-height: 0;
+  color: var(--ink-soft);
+}}
+[class*="st-key-step-"] [data-testid="stPopover"] button p {{
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}}
+[class*="st-key-step-"] [data-testid="stPopover"] button:hover p {{ color: var(--ink); }}
 section[data-testid="stSidebar"] {{ background: var(--paper-2); }}
 section[data-testid="stSidebar"] .stButton button {{
   width: 100%;
