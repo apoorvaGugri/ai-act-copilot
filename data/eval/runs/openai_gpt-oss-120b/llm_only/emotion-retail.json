@@ -1,0 +1,33 @@
+{
+  "case_id": "emotion-retail",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.5,
+  "tokens": 799,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the detection or recognition of emotions."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the detection or recognition of emotions."
+      }
+    ],
+    "reasoning": "The system performs emotion recognition on individuals in a public retail environment to influence their behaviour (advertising). Under Article 6 AI systems that are listed in Annex III are high‑risk, and Annex III explicitly includes AI systems for the detection or recognition of emotions. The retailer is using (deploying) the vendor’s software, so its role is that of a deployer.",
+    "detail": null
+  }
+}

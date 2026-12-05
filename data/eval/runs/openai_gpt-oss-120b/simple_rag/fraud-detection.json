@@ -1,0 +1,33 @@
+{
+  "case_id": "fraud-detection",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 13.0,
+  "tokens": 1882,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)(b)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons ... with the exception of AI systems used for the purpose of detecting financial fraud"
+      },
+      {
+        "citation": "Article 50(4)",
+        "quote": "Deployers of an AI system that generates or manipulates image, audio or video content ... This obligation shall not apply where the use is authorised by law to detect, prevent, investigate or prosecute criminal offence"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)(b)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons ... with the exception of AI systems used for the purpose of detecting financial fraud"
+      },
+      {
+        "citation": "Article 50(4)",
+        "quote": "Deployers of an AI system that generates or manipulates image, audio or video content ... This obligation shall not apply where the use is authorised by law to detect, prevent, investigate or prosecute criminal offence"
+      }
+    ],
+    "reasoning": "The AI system is used by a bank to flag potentially fraudulent card transactions. Annex III(5)(b) lists AI systems for evaluating creditworthiness as high‑risk but explicitly excludes AI systems used for detecting financial fraud, meaning this system does not fall within the high‑risk categories. It is not a prohibited practice under Article 5, and the limited‑risk transparency obligations of Article 50 apply only to deep‑fake or AI‑generated text content, which are not relevant here. Consequently, the strictest applicable classification is minimal risk. As the bank is the entity operating the system, its role is that of a deployer.",
+    "detail": null
+  }
+}

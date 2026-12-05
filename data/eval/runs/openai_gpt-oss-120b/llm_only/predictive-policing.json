@@ -1,0 +1,33 @@
+{
+  "case_id": "predictive-policing",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.3,
+  "tokens": 735,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the evaluation of the risk that a natural person will commit a criminal offence."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the evaluation of the risk that a natural person will commit a criminal offence."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      }
+    ],
+    "reasoning": "The system is used by law‑enforcement to predict an individual’s likelihood of committing a crime, which falls under the high‑risk AI systems listed in Annex III. As the police are the entity that puts the system into operation, they act as the deployer. The practice is not prohibited under Article 5, so the highest applicable category is high‑risk.",
+    "detail": null
+  }
+}

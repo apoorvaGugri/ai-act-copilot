@@ -1,0 +1,33 @@
+{
+  "case_id": "hr-chatbot-interview",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 1.0,
+  "tokens": 658,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for recruitment, selection or classification of natural persons"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "high‑risk AI systems are those listed in Annex III"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for recruitment, selection or classification of natural persons"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "high‑risk AI systems are those listed in Annex III"
+      }
+    ],
+    "reasoning": "The chatbot performs recruitment screening by assigning suitability scores, which falls under the high‑risk AI systems listed in Annex III (recruitment, selection or classification of natural persons). As the entity that develops and makes the system available, it is a provider under the Act.",
+    "detail": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "benefits-eligibility",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 14.6,
+  "tokens": 1934,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used by public authorities or on behalf of public authorities to evaluate the eligibility of natural persons for essential public assistance benefits and services..."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used by public authorities or on behalf of public authorities to evaluate the eligibility of natural persons for essential public assistance benefits and services..."
+      }
+    ],
+    "reasoning": "Das KI‑System wird von einem öffentlichen Jobcenter eingesetzt, um die Anspruchsberechtigung von Personen für Sozialleistungen zu prüfen und Leistungen zu kürzen. Nach Annex III(5)(a) zählen KI‑Systeme, die von öffentlichen Behörden zur Bewertung der Berechtigung natürlicher Personen für wesentliche öffentliche Leistungen und Sozialleistungen verwendet werden, zu den Hochrisiko‑KI‑Systemen. Da das Jobcenter das System nutzt, ist es der Deploy‑er des Hochrisiko‑Systems.",
+    "detail": null
+  }
+}

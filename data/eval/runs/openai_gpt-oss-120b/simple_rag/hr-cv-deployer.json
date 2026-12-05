@@ -1,0 +1,25 @@
+{
+  "case_id": "hr-cv-deployer",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 42.2,
+  "tokens": 1913,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(4)(a)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)(a)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications"
+      }
+    ],
+    "reasoning": "The system is used to rank and automatically reject job applicants, which falls under the definition of AI systems for recruitment or selection of natural persons in Annex III(4)(a). Such systems are listed as high‑risk under Article 6(2), so the strictest applicable tier is high‑risk. The HR department is the entity that uses (deploys) the purchased software, making it a deployer.",
+    "detail": null
+  }
+}

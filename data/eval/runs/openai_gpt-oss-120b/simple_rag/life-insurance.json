@@ -1,0 +1,25 @@
+{
+  "case_id": "life-insurance",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 10.5,
+  "tokens": 1556,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)(c)",
+        "quote": "AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)(c)",
+        "quote": "AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance"
+      }
+    ],
+    "reasoning": "The AI system is used to assess risk and set pricing for life and health insurance, which falls under Annex III(5)(c) that lists \"AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance\" as high‑risk AI systems pursuant to Article 6(2). As the insurer is using a model it purchased, it is the deployer of the system.",
+    "detail": null
+  }
+}

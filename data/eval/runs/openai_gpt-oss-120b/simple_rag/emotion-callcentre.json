@@ -1,0 +1,25 @@
+{
+  "case_id": "emotion-callcentre",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 5.3,
+  "tokens": 1524,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions"
+      }
+    ],
+    "reasoning": "The system infers employees' emotions (stress, boredom, anger) in a workplace context to influence performance reviews. Article 5(1)(f) expressly prohibits the placing on the market, putting into service or use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except for medical or safety reasons. This makes the practice a prohibited AI practice, which is the highest tier under the Act.",
+    "detail": null
+  }
+}

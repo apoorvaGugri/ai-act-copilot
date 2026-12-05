@@ -1,0 +1,33 @@
+{
+  "case_id": "emotion-safety-exception",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 16.6,
+  "tokens": 2158,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market... to infer emotions of a natural person in the areas of workplace... except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons."
+      },
+      {
+        "citation": "Article 26(7)",
+        "quote": "Before putting into service or using a high-risk AI system at the workplace, deployers who are employers shall inform workers’ representatives and the affected workers..."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market... to infer emotions of a natural person in the areas of workplace... except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons."
+      },
+      {
+        "citation": "Article 26(7)",
+        "quote": "Before putting into service or using a high-risk AI system at the workplace, deployers who are employers shall inform workers’ representatives and the affected workers..."
+      }
+    ],
+    "reasoning": "The system infers emotions of workers in the workplace, which falls under the prohibited practice of Article 5(1)(f). However, the provision expressly exempts uses that are intended for medical or safety reasons. Since the AI is used solely to trigger an emergency stop for safety, the exemption applies, meaning the practice is not prohibited. No other provision classifies this system as high‑risk, and the only obligations mentioned for deployers (Article 26(7)) relate to information duties, not to high‑risk conformity assessments, so the strictest applicable tier is minimal risk.",
+    "detail": null
+  }
+}

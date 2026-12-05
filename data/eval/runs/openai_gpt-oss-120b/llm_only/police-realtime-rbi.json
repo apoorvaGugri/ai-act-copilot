@@ -1,0 +1,25 @@
+{
+  "case_id": "police-realtime-rbi",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.9,
+  "tokens": 766,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "The use of real‑time remote biometric identification systems in publicly accessible spaces for law‑enforcement purposes is prohibited."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "The use of real‑time remote biometric identification systems in publicly accessible spaces for law‑enforcement purposes is prohibited."
+      }
+    ],
+    "reasoning": "The system performs live facial recognition, i.e., real‑time remote biometric identification in a publicly accessible train station for law‑enforcement purposes. Article 5(1)(d) expressly prohibits such practices, making the strictest tier ‘prohibited’.",
+    "detail": null
+  }
+}

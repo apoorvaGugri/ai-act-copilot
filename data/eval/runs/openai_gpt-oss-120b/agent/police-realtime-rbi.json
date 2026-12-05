@@ -1,0 +1,165 @@
+{
+  "case_id": "police-realtime-rbi",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 39.0,
+  "tokens": 5036,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement"
+      },
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "(iii) the localisation or identification of a person suspected of having committed a criminal offence ... punishable ... for a maximum period of at least four years"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement"
+      },
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "(iii) the localisation or identification of a person suspected of having committed a criminal offence ... punishable ... for a maximum period of at least four years"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The city police use live facial recognition on CCTV cameras in train stations to find people who are wanted for shoplifting.",
+        "purpose": "Identify individuals wanted for shoplifting based on live video analysis.",
+        "sector": "law enforcement",
+        "users": "city police",
+        "affected_persons": "people captured by CCTV cameras, particularly those suspected of shoplifting",
+        "data": [
+          "facial images",
+          "video footage"
+        ],
+        "autonomy": null,
+        "actor": "uses",
+        "missing": []
+      },
+      "tier": "prohibited",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The organisation \"city police\" uses the facial‑recognition system in its professional law‑enforcement activity. Under Article 3(4) a deployer is a natural or legal person using an AI system under its authority. No indication it develops, markets, imports or distributes the system, so other roles do not apply.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "The system is a real‑time remote biometric identification system used in a publicly accessible space for law‑enforcement. Article 5(1)(h) prohibits such use unless it is strictly necessary for one of the listed objectives, including (iii) localisation of a person suspected of a criminal offence punishable by at least four years. Shoplifting does not meet that severity threshold, so the exception does not apply, making the use prohibited.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(h)",
+              "quote": "the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 5(1)(h)",
+              "quote": "(iii) the localisation or identification of a person suspected of having committed a criminal offence ... punishable ... for a maximum period of at least four years",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(2)",
+            "Article 5(3)"
+          ],
+          "queries": [
+            "prohibited AI practice: Identify individuals wanted for shoplifting based on live video analysis."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The organisation \"city police\" uses the facial‑recognition system in its professional law‑enforcement activity. Under Article 3(4) a deployer is a natural or legal person using an AI system under its authority. No indication it develops, markets, imports or distributes the system, so other roles do not apply.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(h)",
+          "header": "Article 5(1)(h) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(h) the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement, unless and in so far as such use is strictly necessary for one of the following objectives:\n(i) the targeted search for specific victims of abduction, trafficking in human beings or sexual exploitation of human beings, as well as searching for missing persons;\n(ii) the prevention of a specific, substantial and imminent threat to the life or physical safety of natural persons or a genuine and present or genuine and foreseeable threat of a terrorist attack;\n(iii) the localisation or identification of a person suspected of having committed a criminal offence, for the purpose of conducting a criminal investigation, prosecution or executing a criminal penalty for offences referred to in Annex II and punishable in the Member State concerned by a custodial sentence or a detention order for a maximum period of at least four years; Point (h) of the first subparagraph is without prejudice to Article 9 of Regulation (EU) 2016/679 for the processing of biometric data for purposes other than law enforcement.",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 184,
+          "page_end": 185
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

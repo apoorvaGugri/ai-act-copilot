@@ -1,0 +1,152 @@
+{
+  "case_id": "predictive-policing",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 30.7,
+  "tokens": 4712,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "the use of an AI system for making risk assessments of natural persons ... to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "the use of an AI system for making risk assessments of natural persons ... to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The system predicts how likely each individual is to commit a crime based on their personality profile and social background.",
+        "purpose": "To assess the likelihood of individuals committing a crime, informing policing decisions.",
+        "sector": "law enforcement",
+        "users": "Police officers operating the system",
+        "affected_persons": "Individuals whose personality and social background data are analyzed",
+        "data": [
+          "personality profile",
+          "social background"
+        ],
+        "autonomy": null,
+        "actor": "uses",
+        "missing": []
+      },
+      "tier": "prohibited",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The description states that the organisation uses the system, with police officers operating it. Under Article 3(4) a deployer is a person or body using an AI system under its authority. No information is given about development, marketing, import or distribution, so the deployer role applies.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "The system is used to predict a person's likelihood of committing a crime based solely on profiling of personality traits and social background, which matches the prohibited practice in Article 5(1)(d). No exemption applies.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(d)",
+              "quote": "the use of an AI system for making risk assessments of natural persons ... to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(2)",
+            "Annex III(6)"
+          ],
+          "queries": [
+            "prohibited AI practice: To assess the likelihood of individuals committing a crime, informing policing decisions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states that the organisation uses the system, with police officers operating it. Under Article 3(4) a deployer is a person or body using an AI system under its authority. No information is given about development, marketing, import or distribution, so the deployer role applies.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(d)",
+          "header": "Article 5(1)(d) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(d) the placing on the market, the putting into service for this specific purpose, or the use of an AI system for making risk assessments of natural persons in order to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits and characteristics; this prohibition shall not apply to AI systems used to support the human assessment of the involvement of a person in a criminal activity, which is already based on objective and verifiable facts directly linked to a criminal activity;",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 183,
+          "page_end": 183
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

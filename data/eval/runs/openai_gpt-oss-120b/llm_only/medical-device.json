@@ -1,0 +1,33 @@
+{
+  "case_id": "medical-device",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.6,
+  "tokens": 594,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk."
+      },
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems intended to be used as medical devices for diagnosis or treatment."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk."
+      },
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems intended to be used as medical devices for diagnosis or treatment."
+      }
+    ],
+    "reasoning": "The system is AI for medical diagnosis (tumour detection in MRI), which falls under the high‑risk AI systems listed in Annex III as a medical device. As a developer of the AI software, the organisation is the provider under the Act. High‑risk classification overrides lower tiers.",
+    "detail": null
+  }
+}

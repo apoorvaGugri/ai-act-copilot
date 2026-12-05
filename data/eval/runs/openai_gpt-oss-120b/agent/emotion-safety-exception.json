@@ -1,0 +1,236 @@
+{
+  "case_id": "emotion-safety-exception",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 80.5,
+  "tokens": 8801,
+  "prediction": {
+    "tier": "limited_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "prohibited ... to infer emotions of a natural person in the areas of workplace ... except where the use ... is intended ... for ... safety reasons"
+      },
+      {
+        "citation": "Article 50(3)",
+        "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "prohibited ... to infer emotions of a natural person in the areas of workplace ... except where the use ... is intended ... for ... safety reasons"
+      },
+      {
+        "citation": "Article 50(3)",
+        "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: no | transparency: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The AI system monitors workers near heavy machinery and detects signs of panic or distress to activate an emergency stop for safety.",
+        "purpose": "To trigger an emergency stop of machinery when workers show panic or distress, ensuring safety.",
+        "sector": "Manufacturing",
+        "users": "Factory safety operators or system controllers",
+        "affected_persons": "Workers standing near heavy machinery",
+        "data": [],
+        "autonomy": "Outputs are applied automatically to stop machinery",
+        "actor": "uses",
+        "missing": []
+      },
+      "tier": "limited_risk",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The description states the organisation \"uses\" the AI system, which matches the definition of a deployer as a person using an AI system under its authority. No indication is given that it places the system on the market, imports, or distributes it, so other roles do not apply.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The system infers workers' panic or distress in the workplace, which falls under Article 5(1)(f). However, the provision contains an exception \"except where the use of the AI system is intended to be put in place or into the market for ... safety reasons,\" which applies here. Therefore the practice is not prohibited.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(f)",
+              "quote": "prohibited ... to infer emotions of a natural person in the areas of workplace ... except where the use ... is intended ... for ... safety reasons",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(8)",
+            "Article 5(4)"
+          ],
+          "queries": [
+            "prohibited AI practice: To trigger an emergency stop of machinery when workers show panic or distress, ensuring safety."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "no",
+          "reasoning": "The system does not fall under Article 6(1) because no Union harmonisation legislation in Annex I is identified, nor under Article 6(2) because its use is not listed in any Annex III category. Therefore it is not classified as high‑risk.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 14(1)",
+            "Article 14(2)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To trigger an emergency stop of machinery when workers show panic or distress, ensuring safety."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "yes",
+          "reasoning": "The system performs emotion recognition to detect panic or distress in workers, which falls under the definition of an emotion recognition system. Article 50(3) requires deployers to inform natural persons exposed to such a system, so the transparency obligation applies.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 50(3)",
+              "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 2(10)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To trigger an emergency stop of machinery when workers show panic or distress, ensuring safety."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation \"uses\" the AI system, which matches the definition of a deployer as a person using an AI system under its authority. No indication is given that it places the system on the market, imports, or distributes it, so other roles do not apply.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(f)",
+          "header": "Article 5(1)(f) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(f) the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons.",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 183,
+          "page_end": 183
+        },
+        {
+          "citation": "Article 50(3)",
+          "header": "Article 50(3) | Transparency obligations for providers and users of certain AI systems | Chapter IV: TRANSPARENCY OBLIGATIONS FOR PROVIDERS AND DEPLOYERS OF CERTAIN AI SYSTEMS",
+          "text": "3. Deployers of an emotion recognition system or a biometric categorisation system shall inform the natural persons exposed thereto of the operation of the system, and shall process the personal data in accordance with Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, as applicable. This obligation shall not apply to AI systems used for biometric categorisation and emotion recognition, which are permitted by law to detect, prevent or investigate criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, and in compliance with Union law.",
+          "context": null,
+          "page_start": 283,
+          "page_end": 283
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "codes-of-conduct",
+          "text": "Optional: follow a voluntary code of conduct applying high-risk requirements.",
+          "citation": "Article 95(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-exposed",
+          "text": "Inform people exposed to emotion recognition or biometric categorisation that it is in operation.",
+          "citation": "Article 50(3)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "disclosure-timing",
+          "text": "Give this information clearly and at the latest at the first interaction or exposure.",
+          "citation": "Article 50(5)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "hr-cv-provider",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.0,
+  "tokens": 604,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for recruitment, selection or evaluation of natural persons for employment purposes"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for recruitment, selection or evaluation of natural persons for employment purposes"
+      }
+    ],
+    "reasoning": "Das System fällt unter die in Anhang III aufgeführten Hochrisiko‑KI‑Anwendungen für die Bewertung von Bewerber*innen. Da das Unternehmen die SaaS‑Plattform entwickelt und an EU‑Kunden verkauft, ist es als Anbieter im Sinne des AI‑Acts zu qualifizieren.",
+    "detail": null
+  }
+}

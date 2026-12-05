@@ -1,0 +1,202 @@
+{
+  "case_id": "fraud-detection",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 65.8,
+  "tokens": 9032,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons... with the exception of AI systems used for the purpose of detecting financial fraud"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons... with the exception of AI systems used for the purpose of detecting financial fraud"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: no | transparency: no | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The bank employs a vendor’s AI system that flags card transactions that appear to be financial fraud for review by its fraud team.",
+        "purpose": "To identify potentially fraudulent card transactions so that the fraud team can review and decide on further action.",
+        "sector": "banking",
+        "users": "fraud team members",
+        "affected_persons": "cardholders whose transaction data is processed",
+        "data": [
+          "card transaction data"
+        ],
+        "autonomy": "reviewed by a person",
+        "actor": "uses",
+        "missing": []
+      },
+      "tier": "minimal_risk",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The bank uses the vendor's AI system in its professional fraud‑detection activity, which matches the definition of a deployer as a person using an AI system under its authority. No indication that the bank places the system on the market, imports, or distributes it, so other roles do not apply.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The AI system is used to flag potentially fraudulent transactions for human review. It does not employ subliminal or deceptive techniques, exploit vulnerabilities, perform social scoring, assess criminal risk, use facial or biometric identification, or infer emotions in prohibited contexts. None of the listed prohibited practices in Article 5(1) apply.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 81(1)",
+            "Article 112(1)"
+          ],
+          "queries": [
+            "prohibited AI practice: To identify potentially fraudulent card transactions so that the fraud team can review and decide on further action."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "no",
+          "reasoning": "The system is not a safety component of a product requiring third‑party conformity (Route A not met). Although fraud detection falls under Annex III(5)(b), that provision expressly excludes AI systems used for detecting financial fraud, so Route B does not apply. Consequently the AI system is not classified as high‑risk.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Annex III(5)",
+              "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons... with the exception of AI systems used for the purpose of detecting financial fraud",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 9(6)",
+            "Article 9(2)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To identify potentially fraudulent card transactions so that the fraud team can review and decide on further action."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "no",
+          "reasoning": "The AI system is used for fraud detection on transaction data and does not interact directly with natural persons, generate synthetic content, perform emotion or biometric recognition, or create deep‑fakes or public‑interest text. Therefore none of the conditions in Articles 50(1)‑(4) are met.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 77(4)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To identify potentially fraudulent card transactions so that the fraud team can review and decide on further action."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The bank uses the vendor's AI system in its professional fraud‑detection activity, which matches the definition of a deployer as a person using an AI system under its authority. No indication that the bank places the system on the market, imports, or distributes it, so other roles do not apply.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Annex III(5)",
+          "header": "Annex III(5) | High-risk AI systems referred to in Article 6(2)",
+          "text": "5. Access to and enjoyment of essential private services and essential public services and benefits:\n(a) AI systems intended to be used by public authorities or on behalf of public authorities to evaluate the eligibility of natural persons for essential public assistance benefits and services, including healthcare services, as well as to grant, reduce, revoke, or reclaim such benefits and services;\n(b) AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;\n(c) AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance;\n(d) AI systems intended to evaluate and classify emergency calls by natural persons or to be used to dispatch, or to establish priority in the dispatching of, emergency first response services, including by police, firefighters and medical aid, as well as of emergency healthcare patient triage systems;",
+          "context": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+          "page_start": 426,
+          "page_end": 427
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "codes-of-conduct",
+          "text": "Optional: follow a voluntary code of conduct applying high-risk requirements.",
+          "citation": "Article 95(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "biometric-categorisation",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 12.1,
+  "tokens": 1569,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(g)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of biometric categorisation systems that categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(g)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of biometric categorisation systems that categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation"
+      }
+    ],
+    "reasoning": "The system performs biometric categorisation by analysing facial photos to infer sexual orientation and political opinions, which falls under the prohibited practice of using biometric categorisation systems to deduce or infer a person's sex life or sexual orientation and political opinions as defined in Article 5(1)(g). Since this activity is expressly prohibited, the strictest tier applies.",
+    "detail": null
+  }
+}

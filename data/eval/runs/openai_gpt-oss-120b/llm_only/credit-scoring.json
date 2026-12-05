@@ -1,0 +1,25 @@
+{
+  "case_id": "credit-scoring",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 3.9,
+  "tokens": 686,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems for credit scoring, i.e. the assessment of the creditworthiness of natural persons"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems for credit scoring, i.e. the assessment of the creditworthiness of natural persons"
+      }
+    ],
+    "reasoning": "Das KI‑System wird zur Kreditwürdigkeitsprüfung von Privatkunden eingesetzt. Nach Anhang III(4) des AI‑Acts zählen Kredit‑Scoring‑Systeme zu den Hochrisiko‑KI‑Systemen. Da die Bank das System eines Drittanbieters nutzt, ist sie als Anwender (Deployer) zu qualifizieren.",
+    "detail": null
+  }
+}

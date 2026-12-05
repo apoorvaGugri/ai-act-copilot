@@ -1,0 +1,25 @@
+{
+  "case_id": "hr-cv-provider",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 15.2,
+  "tokens": 2098,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "reasoning": "Die SaaS‑Plattform dient der Analyse von Bewerbungen, Bewertung von Kandidaten und Erstellung von Ranglisten für Personalabteilungen. Nach Annex III(4) zählen KI‑Systeme, die für die Rekrutierung oder Auswahl natürlicher Personen eingesetzt werden, zu den Hochrisiko‑KI‑Systemen gemäß Artikel 6(2). Da das beschriebene System genau diese Funktion erfüllt, ist es ein Hochrisiko‑System. Der Anbieter muss daher die Pflichten für Anbieter von Hochrisiko‑KI‑Systemen nach Artikel 16 erfüllen, einschließlich Konformitätsbewertung und EU‑Konformitätserklärung.",
+    "detail": null
+  }
+}

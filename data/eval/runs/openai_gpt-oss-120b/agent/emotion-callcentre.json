@@ -1,0 +1,151 @@
+{
+  "case_id": "emotion-callcentre",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 39.5,
+  "tokens": 5278,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where ... for medical or safety reasons"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where ... for medical or safety reasons"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The system analyses employees' voice recordings to infer emotions such as stress, boredom, or anger, and provides scores that are used in performance reviews.",
+        "purpose": "To assess employees' emotional states and incorporate the resulting scores into performance review decisions.",
+        "sector": null,
+        "users": null,
+        "affected_persons": "employees",
+        "data": [
+          "voice recordings"
+        ],
+        "autonomy": null,
+        "actor": "uses it",
+        "missing": []
+      },
+      "tier": "prohibited",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The description states the organisation \"uses it,\" which matches the definition of a deployer as a person using an AI system under its authority. No indication is given that the organisation develops, places on the market, imports, or distributes the system.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "The system infers employees' emotions from voice recordings and uses the scores in workplace performance reviews. Article 5(1)(f) prohibits AI that infers emotions in the workplace unless used for medical or safety reasons, which are not indicated.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(f)",
+              "quote": "to infer emotions of a natural person in the areas of workplace and education institutions, except where ... for medical or safety reasons",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 112(1)",
+            "Article 81(1)"
+          ],
+          "queries": [
+            "prohibited AI practice: To assess employees' emotional states and incorporate the resulting scores into performance review decisions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation \"uses it,\" which matches the definition of a deployer as a person using an AI system under its authority. No indication is given that the organisation develops, places on the market, imports, or distributes the system.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(f)",
+          "header": "Article 5(1)(f) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(f) the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons.",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 183,
+          "page_end": 183
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

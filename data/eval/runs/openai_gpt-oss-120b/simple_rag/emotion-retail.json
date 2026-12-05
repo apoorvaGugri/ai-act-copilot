@@ -1,0 +1,33 @@
+{
+  "case_id": "emotion-retail",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 8.4,
+  "tokens": 1353,
+  "prediction": {
+    "tier": "limited_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 3(39)",
+        "quote": "‘emotion recognition system’ means an AI system for the purpose of identifying or inferring emotions or intentions of natural persons on the basis of their biometric data;"
+      },
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market... or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions..."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 3(39)",
+        "quote": "‘emotion recognition system’ means an AI system for the purpose of identifying or inferring emotions or intentions of natural persons on the basis of their biometric data;"
+      },
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the placing on the market... or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions..."
+      }
+    ],
+    "reasoning": "The system is an emotion recognition system (Article 3(39)) used in a retail environment to adjust advertising. Article 5(1)(f) prohibits the use of AI to infer emotions only in the areas of workplace and education institutions, which does not cover retail stores. Since the practice is not prohibited and the system does not fall within the high‑risk categories listed in Annex I or Annex III, only the transparency obligations of Article 50 apply, placing it in the limited‑risk tier.",
+    "detail": null
+  }
+}

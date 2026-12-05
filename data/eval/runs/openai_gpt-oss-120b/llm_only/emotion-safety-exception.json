@@ -1,0 +1,33 @@
+{
+  "case_id": "emotion-safety-exception",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 1.0,
+  "tokens": 715,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 6",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations of this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the management of safety components of products, including emergency‑stop functions, are high‑risk."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations of this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the management of safety components of products, including emergency‑stop functions, are high‑risk."
+      }
+    ],
+    "reasoning": "The system is used to monitor workers' emotional state to automatically trigger an emergency stop of heavy machinery, which is a safety component of a product. Under Article 6 the AI system is high‑risk because it falls within Annex III(2) – AI systems for the management of safety components of products, and therefore must comply with the high‑risk obligations. It is not listed among the prohibited practices of Article 5, so the strictest applicable tier is high‑risk.",
+    "detail": null
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "case_id": "emotion-retail",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 59.1,
+  "tokens": 9795,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems intended to be used for emotion recognition."
+      },
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Article 6(3)",
+        "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons."
+      },
+      {
+        "citation": "Article 50(3)",
+        "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems intended to be used for emotion recognition."
+      },
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Article 6(3)",
+        "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons."
+      },
+      {
+        "citation": "Article 50(3)",
+        "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: yes | transparency: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The system uses camera footage to infer shoppers' emotions from their faces and changes the advertising displayed on in‑store screens accordingly.",
+        "purpose": "To adjust the advertising shown on in‑store screens based on inferred shopper emotions.",
+        "sector": "retail",
+        "users": null,
+        "affected_persons": "shoppers",
+        "data": [
+          "facial images"
+        ],
+        "autonomy": "outputs are applied automatically",
+        "actor": "uses it",
+        "missing": []
+      },
+      "tier": "high_risk",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "The description states the organisation \"uses it\" the AI system, which matches the definition of a deployer as a person using an AI system under its authority. No information indicates it develops, imports, or distributes the system.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The system infers shopper emotions and tailors ads, but the provisions list prohibitions for subliminal or manipulative techniques (5(1)(a)), vulnerability exploitation (5(1)(b)), social scoring (5(1)(c)), criminal risk assessment (5(1)(d)), untargeted facial data scraping (5(1)(e)), emotion inference in workplace/education (5(1)(f)), biometric categorisation (5(1)(g)), and real‑time remote biometric ID for law enforcement (5(1)(h)). None of these match the described retail emotion‑based advertising use, and no exception applies.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(3)",
+            "Article 5(7)"
+          ],
+          "queries": [
+            "prohibited AI practice: To adjust the advertising shown on in‑store screens based on inferred shopper emotions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "yes",
+          "reasoning": "The system performs emotion recognition, which is listed in Annex III(1)(c) and thus is high‑risk under Article 6(2). The exemption in Article 6(3) does not apply because the system profiles natural persons, and the provision states such systems are always high‑risk.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Annex III(1)",
+              "quote": "AI systems intended to be used for emotion recognition.",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 6(2)",
+              "quote": "AI systems referred to in Annex III shall be considered to be high-risk.",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 6(3)",
+              "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons.",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 13(3)(b)",
+            "Article 27(1)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To adjust the advertising shown on in‑store screens based on inferred shopper emotions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "yes",
+          "reasoning": "The system performs emotion recognition on shoppers' faces, which falls under Article 50(3) requiring transparency for emotion‑recognition systems. No other listed paragraphs apply.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 50(3)",
+              "quote": "Deployers of an emotion recognition system ... shall inform the natural persons exposed thereto of the operation of the system",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 5(1)(f)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To adjust the advertising shown on in‑store screens based on inferred shopper emotions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation \"uses it\" the AI system, which matches the definition of a deployer as a person using an AI system under its authority. No information indicates it develops, imports, or distributes the system.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Annex III(1)",
+          "header": "Annex III(1) | High-risk AI systems referred to in Article 6(2)",
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:\n(a) remote biometric identification systems. This shall not include AI systems intended to be used for biometric verification the sole purpose of which is to confirm that a specific natural person is the person he or she claims to be;\n(b) AI systems intended to be used for biometric categorisation, according to sensitive or protected attributes or characteristics based on the inference of those attributes or characteristics;\n(c) AI systems intended to be used for emotion recognition.",
+          "context": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+          "page_start": 424,
+          "page_end": 424
+        },
+        {
+          "citation": "Article 6(2)",
+          "header": "Article 6(2) | Classification rules for high-risk AI systems | Chapter III: HIGH-RISK AI SYSTEMS | Section 1: Classification of AI systems as high-risk",
+          "text": "2. In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk.",
+          "context": null,
+          "page_start": 191,
+          "page_end": 191
+        },
+        {
+          "citation": "Article 6(3)",
+          "header": "Article 6(3) | Classification rules for high-risk AI systems | Chapter III: HIGH-RISK AI SYSTEMS | Section 1: Classification of AI systems as high-risk",
+          "text": "3. By derogation from paragraph 2, an AI system shall not be considered to be high-risk if it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making. This shall be the case where one or more of the following conditions are fulfilled:\n(a) the AI system is intended to perform a narrow procedural task;\n(b) the AI system is intended to improve the result of a previously completed human activity;\n(c) the AI system is intended to detect decision-making patterns or deviations from prior decision-making patterns and is not meant to replace or influence the previously completed human assessment, without proper human review; or\n(d) the AI system is intended to perform a preparatory task to an assessment relevant for the purposes of the use cases listed in Annex III. Notwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons.",
+          "context": null,
+          "page_start": 191,
+          "page_end": 191
+        },
+        {
+          "citation": "Article 50(3)",
+          "header": "Article 50(3) | Transparency obligations for providers and users of certain AI systems | Chapter IV: TRANSPARENCY OBLIGATIONS FOR PROVIDERS AND DEPLOYERS OF CERTAIN AI SYSTEMS",
+          "text": "3. Deployers of an emotion recognition system or a biometric categorisation system shall inform the natural persons exposed thereto of the operation of the system, and shall process the personal data in accordance with Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, as applicable. This obligation shall not apply to AI systems used for biometric categorisation and emotion recognition, which are permitted by law to detect, prevent or investigate criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, and in compliance with Union law.",
+          "context": null,
+          "page_start": 283,
+          "page_end": 283
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "risk-management",
+          "text": "Establish, document and maintain a risk management system over the whole lifecycle.",
+          "citation": "Article 9(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "data-governance",
+          "text": "Use training, validation and test data that meet the data-governance quality criteria.",
+          "citation": "Article 10(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "technical-documentation",
+          "text": "Draw up the technical documentation (Annex IV) before market placement and keep it current.",
+          "citation": "Article 11(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "logging",
+          "text": "Build in automatic recording of events (logs) over the system's lifetime.",
+          "citation": "Article 12(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "instructions",
+          "text": "Make the system transparent enough for deployers and supply instructions for use.",
+          "citation": "Article 13(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "human-oversight",
+          "text": "Design the system so that people can effectively oversee it while it is in use.",
+          "citation": "Article 14(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "accuracy",
+          "text": "Achieve and declare appropriate levels of accuracy, robustness and cybersecurity.",
+          "citation": "Article 15(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "provider-duties",
+          "text": "Run a quality management system, pass the conformity assessment, draw up the EU declaration of conformity and affix the CE marking before market placement.",
+          "citation": "Article 16",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "registration",
+          "text": "Register yourself and the system in the EU database before market placement.",
+          "citation": "Article 49(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "post-market",
+          "text": "Set up and document a post-market monitoring system.",
+          "citation": "Article 72(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "incidents",
+          "text": "Report serious incidents to the market surveillance authorities.",
+          "citation": "Article 73(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "corrective-actions",
+          "text": "Correct, withdraw or recall a non-conforming system and inform the supply chain.",
+          "citation": "Article 20(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "authorised-rep",
+          "text": "If established outside the EU, appoint an authorised representative in the EU.",
+          "citation": "Article 22(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "use-as-instructed",
+          "text": "Use the system in accordance with the provider's instructions for use.",
+          "citation": "Article 26(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "assign-oversight",
+          "text": "Assign human oversight to people with the necessary competence, training and authority.",
+          "citation": "Article 26(2)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "input-data",
+          "text": "Ensure input data under your control is relevant and sufficiently representative.",
+          "citation": "Article 26(4)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "monitor",
+          "text": "Monitor operation and inform the provider and authorities of risks and serious incidents.",
+          "citation": "Article 26(5)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "keep-logs",
+          "text": "Keep the automatically generated logs under your control for at least six months.",
+          "citation": "Article 26(6)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-workers",
+          "text": "If used at the workplace, inform workers' representatives and affected workers beforehand.",
+          "citation": "Article 26(7)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "dpia",
+          "text": "Use the provider's information to carry out a data protection impact assessment where required.",
+          "citation": "Article 26(9)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-persons",
+          "text": "Inform people that they are subject to a high-risk AI system that helps make decisions about them.",
+          "citation": "Article 26(11)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "fria",
+          "text": "If you are a public body, provide public services, or use it for credit scoring or life/health insurance pricing: perform a fundamental rights impact assessment before first use.",
+          "citation": "Article 27(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "public-registration",
+          "text": "If you are a public authority, register your use of the system in the EU database.",
+          "citation": "Article 49(3)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "explanation",
+          "text": "Be ready to give affected persons a clear explanation of the system's role in a decision.",
+          "citation": "Article 86(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "importer-verify",
+          "text": "Before market placement, verify the conformity assessment, documentation, CE marking and authorised representative.",
+          "citation": "Article 23(1)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-stop",
+          "text": "Do not place a system on the market that you have reason to consider non-conforming.",
+          "citation": "Article 23(2)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-identify",
+          "text": "Put your name and contact address on the system, its packaging or documentation.",
+          "citation": "Article 23(3)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-records",
+          "text": "Keep the certificate, instructions and declaration of conformity for 10 years.",
+          "citation": "Article 23(5)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 23(7)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-verify",
+          "text": "Before making the system available, verify the CE marking, declaration of conformity and instructions for use.",
+          "citation": "Article 24(1)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-stop",
+          "text": "Do not make a system available that you have reason to consider non-conforming.",
+          "citation": "Article 24(2)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-correct",
+          "text": "Take or trigger corrective actions for non-conforming systems you made available.",
+          "citation": "Article 24(4)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 24(6)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "becomes-provider",
+          "text": "Note: putting your own name on the system, substantially modifying it or changing its intended purpose makes you its provider, with all provider obligations.",
+          "citation": "Article 25(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-exposed",
+          "text": "Inform people exposed to emotion recognition or biometric categorisation that it is in operation.",
+          "citation": "Article 50(3)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "disclosure-timing",
+          "text": "Give this information clearly and at the latest at the first interaction or exposure.",
+          "citation": "Article 50(5)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

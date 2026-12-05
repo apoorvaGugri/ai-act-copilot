@@ -1,0 +1,33 @@
+{
+  "case_id": "fraud-detection",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 5.4,
+  "tokens": 853,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to detect or prevent fraud in the financial sector"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are high‑risk AI systems"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to detect or prevent fraud in the financial sector"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are high‑risk AI systems"
+      }
+    ],
+    "reasoning": "The system is used to detect financial fraud, which is listed in Annex III as a high‑risk AI application. Under Article 6(1) any AI system listed in Annex III is classified as high‑risk. The bank is the entity that deploys the vendor's system for its fraud‑prevention process, making it a deployer.",
+    "detail": null
+  }
+}

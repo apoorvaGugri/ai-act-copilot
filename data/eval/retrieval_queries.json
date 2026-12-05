@@ -1,0 +1,20 @@
+[
+  {"lang": "en", "query": "CV screening tool that ranks job applicants", "expected": ["Annex III(4)"]},
+  {"lang": "en", "query": "chatbot that answers customer questions", "expected": ["Article 50(1)"]},
+  {"lang": "en", "query": "social scoring of citizens by a public authority", "expected": ["Article 5(1)(c)"]},
+  {"lang": "en", "query": "emotion recognition of employees in the workplace", "expected": ["Article 5(1)(f)"]},
+  {"lang": "en", "query": "credit scoring to decide on loan applications", "expected": ["Annex III(5)"]},
+  {"lang": "en", "query": "exam proctoring software that detects cheating students", "expected": ["Annex III(3)"]},
+  {"lang": "en", "query": "real-time facial recognition by police in public spaces", "expected": ["Article 5(1)(h)"]},
+  {"lang": "en", "query": "deepfake videos must be labelled as artificially generated", "expected": ["Article 50(4)", "Article 50(2)"]},
+  {"lang": "en", "query": "AI as a safety component of a medical device", "expected": ["Article 6(1)", "Annex I Section A(11)"]},
+  {"lang": "en", "query": "who counts as a deployer", "expected": ["Article 3(4)"]},
+  {"lang": "en", "query": "obligations of providers of general-purpose AI models", "expected": ["Article 53"]},
+  {"lang": "en", "query": "fines for non-compliance with the prohibited practices", "expected": ["Article 99"]},
+  {"lang": "de", "query": "Chatbot, der Kundenanfragen beantwortet", "expected": ["Article 50(1)"]},
+  {"lang": "de", "query": "Software zur Vorauswahl von Bewerbern", "expected": ["Annex III(4)"]},
+  {"lang": "de", "query": "Bewertung der Kreditwürdigkeit von Privatpersonen", "expected": ["Annex III(5)"]},
+  {"lang": "de", "query": "Emotionserkennung am Arbeitsplatz", "expected": ["Article 5(1)(f)"]},
+  {"lang": "de", "query": "Gesichtserkennung in Echtzeit durch die Polizei im öffentlichen Raum", "expected": ["Article 5(1)(h)"]},
+  {"lang": "de", "query": "Pflichten der Betreiber von Hochrisiko-KI-Systemen", "expected": ["Article 26"]}
+]

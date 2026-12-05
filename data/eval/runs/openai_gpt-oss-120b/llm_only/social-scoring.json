@@ -1,0 +1,25 @@
+{
+  "case_id": "social-scoring",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.0,
+  "tokens": 717,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the use of AI for social scoring of natural persons"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "the use of AI for social scoring of natural persons"
+      }
+    ],
+    "reasoning": "Das beschriebene KI‑System bewertet das soziale Verhalten von Bürgerinnen und Bürgern über Jahre und verweigert Personen mit niedriger Punktzahl den Zugang zu Sozialwohnungen. Dies entspricht dem in Art. 5 Abs. 1  Buchst. f) genannten Verbot von Sozial‑Scoring natürlicher Personen, das als besonders gefährliche Praxis eingestuft wird. Da das Verbot die höchste Schutzstufe darstellt, ist die strengste Einstufung „prohibited“ anzuwenden, unabhängig von anderen möglichen Risikokategorien.",
+    "detail": null
+  }
+}

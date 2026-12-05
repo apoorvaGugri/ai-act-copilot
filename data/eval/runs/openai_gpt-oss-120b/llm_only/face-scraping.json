@@ -1,0 +1,33 @@
+{
+  "case_id": "face-scraping",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 4.9,
+  "tokens": 718,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems for the biometric identification and categorisation of natural persons"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(1)",
+        "quote": "AI systems for the biometric identification and categorisation of natural persons"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations"
+      }
+    ],
+    "reasoning": "The system is a facial‑recognition database used to identify or categorise natural persons, which falls under the high‑risk AI systems listed in Annex III(1) (biometric identification and categorisation). The organisation supplies the system to third parties, making it a provider under the Act. No prohibition in Article 5 applies, so the highest applicable tier is high‑risk.",
+    "detail": null
+  }
+}

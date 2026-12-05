@@ -1,0 +1,33 @@
+{
+  "case_id": "university-admissions",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 0.9,
+  "tokens": 690,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 6",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations set out in this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the assessment of persons in the context of education and training, including admission decisions."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations set out in this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the assessment of persons in the context of education and training, including admission decisions."
+      }
+    ],
+    "reasoning": "Das beschriebene System trifft automatisierte Entscheidungen über die Zulassung von Studienbewerbern. Solche Systeme fallen unter die Kategorie „Bildungs‑ und Ausbildungs‑Sektor“ in Anhang III und gelten nach Art. 6 als Hochrisiko‑KI, weil sie erhebliche Auswirkungen auf die Rechte und Chancen betroffener Personen haben. Der Anbieter ist die Organisation, die das System entwickelt und bereitstellt, sodass sie die Rolle des Anbieters einnimmt.",
+    "detail": null
+  }
+}

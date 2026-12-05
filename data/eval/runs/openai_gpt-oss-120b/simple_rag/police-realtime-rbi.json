@@ -1,0 +1,25 @@
+{
+  "case_id": "police-realtime-rbi",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 11.2,
+  "tokens": 1786,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement, unless ... strictly necessary for ... (i) targeted search for specific victims ... (ii) prevention of a specific, substantial and imminent threat ... (iii) localisation or identification of a person suspected of having committed a criminal offence ..."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(h)",
+        "quote": "the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement, unless ... strictly necessary for ... (i) targeted search for specific victims ... (ii) prevention of a specific, substantial and imminent threat ... (iii) localisation or identification of a person suspected of having committed a criminal offence ..."
+      }
+    ],
+    "reasoning": "The system is a real‑time remote biometric identification (live facial recognition) used by police in publicly accessible train stations for law‑enforcement purposes (shoplifting). Article 5(1)(h) expressly prohibits such use unless it falls within narrowly defined exceptions (targeted search for abduction/trafficking victims, imminent terrorist threat, or localisation of a person suspected of a serious offence punishable by at least four years). Shoplifting does not meet any of these exceptions, so the practice is prohibited. The police are the entity operating the system, making them the deployer under the Act.",
+    "detail": null
+  }
+}

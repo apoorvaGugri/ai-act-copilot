@@ -1,0 +1,25 @@
+{
+  "case_id": "social-scoring",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 23.5,
+  "tokens": 2994,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "the placing on the market, the putting into service or the use of AI systems for the purpose of the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour ... with the social score leading to ... detrimental or unfavourable treatment"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "the placing on the market, the putting into service or the use of AI systems for the purpose of the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour ... with the social score leading to ... detrimental or unfavourable treatment"
+      }
+    ],
+    "reasoning": "Der Einsatz des KI‑Systems zur Bewertung des sozialen Verhaltens von Bürger*innen über mehrere Jahre und die daraus resultierende Verweigerung von Sozialwohnungen entspricht dem verbotenen Praxisbereich nach Art. 5 Abs. 1 (c). Da die Stadtverwaltung das System einsetzt, ist sie als Deployierender zu qualifizieren.",
+    "detail": null
+  }
+}

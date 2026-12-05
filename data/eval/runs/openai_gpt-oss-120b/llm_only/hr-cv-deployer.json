@@ -1,0 +1,33 @@
+{
+  "case_id": "hr-cv-deployer",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 1.3,
+  "tokens": 768,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended for recruitment, selection, placement, promotion or termination of employment."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended for recruitment, selection, placement, promotion or termination of employment."
+      }
+    ],
+    "reasoning": "The system is used to rank CVs and automatically reject candidates, which falls under the definition of AI systems for recruitment and selection in Annex III. Under Article 6(1) any system listed in Annex III is classified as high‑risk, so the strictest applicable tier is high‑risk. The HR department is the entity that uses (deploys) the vendor‑provided software, making it the deployer.",
+    "detail": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "exam-proctoring",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 9.8,
+  "tokens": 1564,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(3)",
+        "quote": "AI systems intended to be used for monitoring and detecting prohibited behaviour of students during tests in the context of or within educational and vocational training institutions."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(3)",
+        "quote": "AI systems intended to be used for monitoring and detecting prohibited behaviour of students during tests in the context of or within educational and vocational training institutions."
+      }
+    ],
+    "reasoning": "The proctoring software monitors and detects prohibited behaviour of students during tests, which falls under Annex III(3)(d) listing such systems as high‑risk AI. As the university operates the system, it is the deployer.",
+    "detail": null
+  }
+}

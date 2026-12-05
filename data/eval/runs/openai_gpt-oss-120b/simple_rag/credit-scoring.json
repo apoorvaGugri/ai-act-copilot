@@ -1,0 +1,25 @@
+{
+  "case_id": "credit-scoring",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 13.8,
+  "tokens": 1737,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud"
+      }
+    ],
+    "reasoning": "Die Kreditwürdigkeitsbewertung von Privatkunden fällt unter die in Anhang III(5)(b) genannten Hochrisiko‑KI‑Systeme, da sie die Kreditwürdigkeit natürlicher Personen beurteilt. Da die Bank das Modell eines Drittanbieters nutzt, ist sie nicht der Anbieter, sondern der Anwender/Einsetzer des Systems, also ein „deployer“.",
+    "detail": null
+  }
+}

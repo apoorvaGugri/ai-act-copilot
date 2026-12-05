@@ -1,0 +1,151 @@
+{
+  "case_id": "social-scoring",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 32.4,
+  "tokens": 4364,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "evaluation ... over a certain period of time based on their social behaviour ... with the social score leading to ... (ii) detrimental ... treatment ... that is unjustified or disproportionate to their social behaviour"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "evaluation ... over a certain period of time based on their social behaviour ... with the social score leading to ... (ii) detrimental ... treatment ... that is unjustified or disproportionate to their social behaviour"
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "de",
+      "questions": [],
+      "facts": {
+        "summary": "The city administration uses a purchased AI system that evaluates citizens' social behaviour over several years and denies those with low scores access to social housing.",
+        "purpose": "To assess social behaviour and decide whether individuals are granted or denied access to social housing.",
+        "sector": "public administration",
+        "users": "city administration staff",
+        "affected_persons": "citizens",
+        "data": [
+          "social behaviour data over several years"
+        ],
+        "autonomy": "outputs are applied automatically",
+        "actor": "uses it",
+        "missing": []
+      },
+      "tier": "prohibited",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "Die Stadtverwaltung nutzt das gekaufte KI‑System im Rahmen ihrer hoheitlichen Tätigkeit. Sie entwickelt das System nicht und stellt es nicht auf dem Markt bereit, sondern verwendet es nur. Damit entspricht sie der Definition eines Deployers.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "Das System bewertet das Sozialverhalten über mehrere Jahre und weist Personen mit niedrigem Score den Zugang zu Sozialwohnungen ab. Das ist eine soziale Bewertung über einen Zeitraum, die zu einer ungerechtfertigten bzw. unverhältnismäßigen Benachteiligung führt, was nach Art. 5(1)(c) verboten ist.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(c)",
+              "quote": "evaluation ... over a certain period of time based on their social behaviour ... with the social score leading to ... (ii) detrimental ... treatment ... that is unjustified or disproportionate to their social behaviour",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 112(1)",
+            "Article 5(8)"
+          ],
+          "queries": [
+            "prohibited AI practice: To assess social behaviour and decide whether individuals are granted or denied access to social housing."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "Die Stadtverwaltung nutzt das gekaufte KI‑System im Rahmen ihrer hoheitlichen Tätigkeit. Sie entwickelt das System nicht und stellt es nicht auf dem Markt bereit, sondern verwendet es nur. Damit entspricht sie der Definition eines Deployers.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(c)",
+          "header": "Article 5(1)(c) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(c) the placing on the market, the putting into service or the use of AI systems for the purpose of the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour or known, inferred or predicted personal or personality characteristics, with the social score leading to either or both of the following:\n(i) detrimental or unfavourable treatment of certain natural persons or whole groups of persons in social contexts that are unrelated to the contexts in which the data was originally generated or collected;\n(ii) detrimental or unfavourable treatment of certain natural persons or groups of persons that is unjustified or disproportionate to their social behaviour or its gravity;",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 182,
+          "page_end": 182
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "Dies ist eine automatisierte Ersteinschätzung und keine Rechtsberatung."
+      ]
+    }
+  }
+}

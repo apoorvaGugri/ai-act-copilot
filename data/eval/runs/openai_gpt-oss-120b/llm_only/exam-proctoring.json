@@ -1,0 +1,33 @@
+{
+  "case_id": "exam-proctoring",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 5.9,
+  "tokens": 804,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to assess the performance of natural persons in the context of education and training, including for admission, promotion or assessment."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to assess the performance of natural persons in the context of education and training, including for admission, promotion or assessment."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk AI systems."
+      }
+    ],
+    "reasoning": "The proctoring software is an AI system that evaluates the performance of students during exams, which falls under the high‑risk category listed in Annex III of the AI Act. As the university uses the system to monitor and flag cheating, it is the entity that deploys the AI, making it a deployer under the regulation.",
+    "detail": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "emotion-callcentre",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 1.7,
+  "tokens": 800,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the evaluation of the performance of workers, including for decisions on promotion, salary or termination"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the evaluation of the performance of workers, including for decisions on promotion, salary or termination"
+      }
+    ],
+    "reasoning": "The system analyses employees' voice to infer emotional states and feeds scores into performance reviews, which constitutes an AI system for the evaluation of workers' performance. Under Annex III(2) of the AI Act, such systems are classified as high‑risk. The organisation uses a third‑party tool, so it acts as a deployer rather than the provider.",
+    "detail": null
+  }
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-act-copilot"
+version = "0.1.0"
+description = "EU AI Act Compliance Copilot: risk-tier classification with grounded citations"
+requires-python = ">=3.10"
+dependencies = [
+    "pypdf>=4.0",                  # PDF text extraction (pure Python, BSD)
+    "numpy>=1.26",                 # BM25 and vector search
+    "pydantic>=2.6",               # typed, validated data models
+    "sentence-transformers>=3.0",  # embedding model + cross-encoder reranker
+    "langgraph>=0.2",              # agent graph (state machine of reasoning steps)
+    "fastapi>=0.110",              # REST backend
+    "uvicorn>=0.29",               # ASGI server for FastAPI
+    "streamlit>=1.36",             # web frontend
+    "requests>=2.31",              # frontend -> backend HTTP calls
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]  # httpx: FastAPI TestClient
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

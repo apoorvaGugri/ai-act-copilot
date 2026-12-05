@@ -1,0 +1,155 @@
+{
+  "case_id": "face-scraping",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 32.7,
+  "tokens": 4190,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(e)",
+        "quote": "AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(e)",
+        "quote": "AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The system automatically scrapes millions of photos from social media and public websites to create a facial recognition database and sells search access to it.",
+        "purpose": "To provide searchable facial recognition data for customers who want to identify individuals in images.",
+        "sector": null,
+        "users": null,
+        "affected_persons": null,
+        "data": [
+          "photos",
+          "facial images"
+        ],
+        "autonomy": null,
+        "actor": "develops it",
+        "missing": [
+          "affected_persons"
+        ]
+      },
+      "tier": "prohibited",
+      "confidence": 0.81,
+      "role": "provider",
+      "role_reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system or has it developed and places it on the market or puts it into service under its own name. This matches the given information.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "The system automatically scrapes millions of photos from social media and public websites to build a facial‑recognition database, which is exactly the activity prohibited under Article 5(1)(e). No exception applies.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(e)",
+              "quote": "AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(4)",
+            "Article 5(7)"
+          ],
+          "queries": [
+            "prohibited AI practice: To provide searchable facial recognition data for customers who want to identify individuals in images."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system or has it developed and places it on the market or puts it into service under its own name. This matches the given information.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(3)",
+              "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(e)",
+          "header": "Article 5(1)(e) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(e) the placing on the market, the putting into service for this specific purpose, or use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage;",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 183,
+          "page_end": 183
+        },
+        {
+          "citation": "Article 3(3)",
+          "header": "Article 3(3) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(3) ‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge;",
+          "context": null,
+          "page_start": 166,
+          "page_end": 166
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "Not stated and therefore assumed unknown: affected_persons. The result may change once this is clarified.",
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

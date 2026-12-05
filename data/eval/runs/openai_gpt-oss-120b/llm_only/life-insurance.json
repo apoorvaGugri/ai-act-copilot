@@ -1,0 +1,33 @@
+{
+  "case_id": "life-insurance",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 3.3,
+  "tokens": 724,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk and are subject to the conformity‑assessment procedures set out in Chapter II."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the assessment of eligibility for insurance and the determination of premiums or benefits."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are classified as high‑risk and are subject to the conformity‑assessment procedures set out in Chapter II."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the assessment of eligibility for insurance and the determination of premiums or benefits."
+      }
+    ],
+    "reasoning": "The AI system is used to set prices for life and health insurance, which falls under the high‑risk category of AI systems for insurance underwriting and pricing as listed in Annex III. Under Article 6(1) such systems are classified as high‑risk, imposing conformity assessment obligations on the entity that deploys the system. The insurer is not the developer or supplier of the model but uses (deploys) it for its own business, making it a deployer under the Act.",
+    "detail": null
+  }
+}

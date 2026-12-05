@@ -1,0 +1,532 @@
+{
+  "case_id": "hr-chatbot-interview",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 68.3,
+  "tokens": 9224,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons..."
+      },
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Article 6(3)",
+        "quote": "An AI system shall not be considered high-risk... unless it performs profiling of natural persons."
+      },
+      {
+        "citation": "Article 50(1)",
+        "quote": "Providers shall ensure ... that the natural persons concerned are informed that they are interacting with an AI system"
+      },
+      {
+        "citation": "Article 50(2)",
+        "quote": "Providers ... generating synthetic ... text content, shall ensure that the outputs ... are marked ... detectable as artificially generated"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons..."
+      },
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Article 6(3)",
+        "quote": "An AI system shall not be considered high-risk... unless it performs profiling of natural persons."
+      },
+      {
+        "citation": "Article 50(1)",
+        "quote": "Providers shall ensure ... that the natural persons concerned are informed that they are interacting with an AI system"
+      },
+      {
+        "citation": "Article 50(2)",
+        "quote": "Providers ... generating synthetic ... text content, shall ensure that the outputs ... are marked ... detectable as artificially generated"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: yes | transparency: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The AI chatbot conducts text‑based interviews with job applicants and generates a suitability score that recruiters use to select candidates.",
+        "purpose": "To assess job applicants and provide a suitability score that informs recruiters' decisions on interview invitations.",
+        "sector": "HR",
+        "users": "Recruiters",
+        "affected_persons": "Job applicants",
+        "data": [
+          "text chat content"
+        ],
+        "autonomy": "reviewed by a person",
+        "actor": "develops it",
+        "missing": []
+      },
+      "tier": "high_risk",
+      "confidence": 0.9,
+      "role": "provider",
+      "role_reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system. No other role is indicated.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The chatbot provides a suitability score for job applicants, which is a single hiring decision, not a prolonged social score. It does not use subliminal, deceptive techniques, exploit vulnerabilities, or perform prohibited biometric, emotion, or criminal risk assessments. Therefore none of the listed prohibited practices apply.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 112(1)",
+            "Article 81(1)"
+          ],
+          "queries": [
+            "prohibited AI practice: To assess job applicants and provide a suitability score that informs recruiters' decisions on interview invitations."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "yes",
+          "reasoning": "The system matches Annex III(4)(a) as it is used for recruitment and selection of natural persons. The exemption in Article 6(3) does not apply because the system influences decision‑making and performs profiling of applicants. Therefore it is classified as high‑risk.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Annex III(4)",
+              "quote": "AI systems intended to be used for the recruitment or selection of natural persons...",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 6(2)",
+              "quote": "AI systems referred to in Annex III shall be considered to be high-risk.",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 6(3)",
+              "quote": "An AI system shall not be considered high-risk... unless it performs profiling of natural persons.",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 42(1)",
+            "Article 9(6)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To assess job applicants and provide a suitability score that informs recruiters' decisions on interview invitations."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "yes",
+          "reasoning": "The chatbot interacts directly with job applicants, triggering Article 50(1). It also generates synthetic text responses, triggering Article 50(2).",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 50(1)",
+              "quote": "Providers shall ensure ... that the natural persons concerned are informed that they are interacting with an AI system",
+              "status": "verified"
+            },
+            {
+              "citation": "Article 50(2)",
+              "quote": "Providers ... generating synthetic ... text content, shall ensure that the outputs ... are marked ... detectable as artificially generated",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 26(11)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To assess job applicants and provide a suitability score that informs recruiters' decisions on interview invitations."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system. No other role is indicated.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(3)",
+              "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Annex III(4)",
+          "header": "Annex III(4) | High-risk AI systems referred to in Article 6(2)",
+          "text": "4. Employment, workers management and access to self-employment:\n(a) AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;\n(b) AI systems intended to be used to make decisions affecting terms of work-related relationships, the promotion or termination of work-related contractual relationships, to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships.",
+          "context": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+          "page_start": 426,
+          "page_end": 426
+        },
+        {
+          "citation": "Article 6(2)",
+          "header": "Article 6(2) | Classification rules for high-risk AI systems | Chapter III: HIGH-RISK AI SYSTEMS | Section 1: Classification of AI systems as high-risk",
+          "text": "2. In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk.",
+          "context": null,
+          "page_start": 191,
+          "page_end": 191
+        },
+        {
+          "citation": "Article 6(3)",
+          "header": "Article 6(3) | Classification rules for high-risk AI systems | Chapter III: HIGH-RISK AI SYSTEMS | Section 1: Classification of AI systems as high-risk",
+          "text": "3. By derogation from paragraph 2, an AI system shall not be considered to be high-risk if it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making. This shall be the case where one or more of the following conditions are fulfilled:\n(a) the AI system is intended to perform a narrow procedural task;\n(b) the AI system is intended to improve the result of a previously completed human activity;\n(c) the AI system is intended to detect decision-making patterns or deviations from prior decision-making patterns and is not meant to replace or influence the previously completed human assessment, without proper human review; or\n(d) the AI system is intended to perform a preparatory task to an assessment relevant for the purposes of the use cases listed in Annex III. Notwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons.",
+          "context": null,
+          "page_start": 191,
+          "page_end": 191
+        },
+        {
+          "citation": "Article 50(1)",
+          "header": "Article 50(1) | Transparency obligations for providers and users of certain AI systems | Chapter IV: TRANSPARENCY OBLIGATIONS FOR PROVIDERS AND DEPLOYERS OF CERTAIN AI SYSTEMS",
+          "text": "1. Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use. This obligation shall not apply to AI systems authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, unless those systems are available for the public to report a criminal offence.",
+          "context": null,
+          "page_start": 282,
+          "page_end": 282
+        },
+        {
+          "citation": "Article 50(2)",
+          "header": "Article 50(2) | Transparency obligations for providers and users of certain AI systems | Chapter IV: TRANSPARENCY OBLIGATIONS FOR PROVIDERS AND DEPLOYERS OF CERTAIN AI SYSTEMS",
+          "text": "2. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated. Providers shall ensure their technical solutions are effective, interoperable, robust and reliable as far as this is technically feasible, taking into account the specificities and limitations of various types of content, the costs of implementation and the generally acknowledged state-of-the-art, as may be reflected in relevant technical standards. This obligation shall not apply to the extent the AI systems perform an assistive function for standard editing or do not substantially alter the input data provided by the deployer or the semantics thereof, or where authorised by law to detect, prevent, investigate or prosecute criminal offences.",
+          "context": null,
+          "page_start": 283,
+          "page_end": 283
+        },
+        {
+          "citation": "Article 3(3)",
+          "header": "Article 3(3) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(3) ‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge;",
+          "context": null,
+          "page_start": 166,
+          "page_end": 166
+        }
+      ],
+      "obligations": [
+        {
+          "id": "risk-management",
+          "text": "Establish, document and maintain a risk management system over the whole lifecycle.",
+          "citation": "Article 9(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "data-governance",
+          "text": "Use training, validation and test data that meet the data-governance quality criteria.",
+          "citation": "Article 10(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "technical-documentation",
+          "text": "Draw up the technical documentation (Annex IV) before market placement and keep it current.",
+          "citation": "Article 11(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "logging",
+          "text": "Build in automatic recording of events (logs) over the system's lifetime.",
+          "citation": "Article 12(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "instructions",
+          "text": "Make the system transparent enough for deployers and supply instructions for use.",
+          "citation": "Article 13(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "human-oversight",
+          "text": "Design the system so that people can effectively oversee it while it is in use.",
+          "citation": "Article 14(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "accuracy",
+          "text": "Achieve and declare appropriate levels of accuracy, robustness and cybersecurity.",
+          "citation": "Article 15(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "provider-duties",
+          "text": "Run a quality management system, pass the conformity assessment, draw up the EU declaration of conformity and affix the CE marking before market placement.",
+          "citation": "Article 16",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "registration",
+          "text": "Register yourself and the system in the EU database before market placement.",
+          "citation": "Article 49(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "post-market",
+          "text": "Set up and document a post-market monitoring system.",
+          "citation": "Article 72(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "incidents",
+          "text": "Report serious incidents to the market surveillance authorities.",
+          "citation": "Article 73(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "corrective-actions",
+          "text": "Correct, withdraw or recall a non-conforming system and inform the supply chain.",
+          "citation": "Article 20(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "authorised-rep",
+          "text": "If established outside the EU, appoint an authorised representative in the EU.",
+          "citation": "Article 22(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "use-as-instructed",
+          "text": "Use the system in accordance with the provider's instructions for use.",
+          "citation": "Article 26(1)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "assign-oversight",
+          "text": "Assign human oversight to people with the necessary competence, training and authority.",
+          "citation": "Article 26(2)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "input-data",
+          "text": "Ensure input data under your control is relevant and sufficiently representative.",
+          "citation": "Article 26(4)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "monitor",
+          "text": "Monitor operation and inform the provider and authorities of risks and serious incidents.",
+          "citation": "Article 26(5)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "keep-logs",
+          "text": "Keep the automatically generated logs under your control for at least six months.",
+          "citation": "Article 26(6)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "inform-workers",
+          "text": "If used at the workplace, inform workers' representatives and affected workers beforehand.",
+          "citation": "Article 26(7)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "dpia",
+          "text": "Use the provider's information to carry out a data protection impact assessment where required.",
+          "citation": "Article 26(9)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "inform-persons",
+          "text": "Inform people that they are subject to a high-risk AI system that helps make decisions about them.",
+          "citation": "Article 26(11)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "fria",
+          "text": "If you are a public body, provide public services, or use it for credit scoring or life/health insurance pricing: perform a fundamental rights impact assessment before first use.",
+          "citation": "Article 27(1)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "public-registration",
+          "text": "If you are a public authority, register your use of the system in the EU database.",
+          "citation": "Article 49(3)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "explanation",
+          "text": "Be ready to give affected persons a clear explanation of the system's role in a decision.",
+          "citation": "Article 86(1)",
+          "addressee": "deployer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-verify",
+          "text": "Before market placement, verify the conformity assessment, documentation, CE marking and authorised representative.",
+          "citation": "Article 23(1)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-stop",
+          "text": "Do not place a system on the market that you have reason to consider non-conforming.",
+          "citation": "Article 23(2)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-identify",
+          "text": "Put your name and contact address on the system, its packaging or documentation.",
+          "citation": "Article 23(3)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-records",
+          "text": "Keep the certificate, instructions and declaration of conformity for 10 years.",
+          "citation": "Article 23(5)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 23(7)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-verify",
+          "text": "Before making the system available, verify the CE marking, declaration of conformity and instructions for use.",
+          "citation": "Article 24(1)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-stop",
+          "text": "Do not make a system available that you have reason to consider non-conforming.",
+          "citation": "Article 24(2)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-correct",
+          "text": "Take or trigger corrective actions for non-conforming systems you made available.",
+          "citation": "Article 24(4)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 24(6)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "disclose-ai",
+          "text": "Design the system so that people are told they are interacting with an AI system.",
+          "citation": "Article 50(1)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "mark-synthetic",
+          "text": "Mark generated audio, image, video or text as artificially generated in a machine-readable way.",
+          "citation": "Article 50(2)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "disclosure-timing",
+          "text": "Give this information clearly and at the latest at the first interaction or exposure.",
+          "citation": "Article 50(5)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

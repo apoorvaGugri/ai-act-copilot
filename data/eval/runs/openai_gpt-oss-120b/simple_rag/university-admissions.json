@@ -1,0 +1,25 @@
+{
+  "case_id": "university-admissions",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 15.3,
+  "tokens": 2099,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(3)",
+        "quote": "AI systems intended to be used to determine access or admission or to assign natural persons to educational and vocational training institutions at all levels;"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(3)",
+        "quote": "AI systems intended to be used to determine access or admission or to assign natural persons to educational and vocational training institutions at all levels;"
+      }
+    ],
+    "reasoning": "Das beschriebene System entscheidet automatisch über die Zulassung von Bewerber*innen zu einem Studium. Nach Annex III(3)(a) zählen KI‑Systeme, die zur Bestimmung des Zugangs oder der Aufnahme in Bildungseinrichtungen eingesetzt werden, zu den Hochrisiko‑KI‑Systemen gemäß Artikel 6. Daher ist die strengste Klassifizierung „high_risk“.",
+    "detail": null
+  }
+}

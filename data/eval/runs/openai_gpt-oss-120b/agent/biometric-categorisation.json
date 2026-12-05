@@ -1,0 +1,151 @@
+{
+  "case_id": "biometric-categorisation",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 28.7,
+  "tokens": 4305,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(g)",
+        "quote": "categorise ... based on their biometric data to deduce or infer ... political opinions ... sexual orientation"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(g)",
+        "quote": "categorise ... based on their biometric data to deduce or infer ... political opinions ... sexual orientation"
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service"
+      }
+    ],
+    "reasoning": "prohibited: yes | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The software analyses face photos to infer individuals' sexual orientation and political opinions for advertising targeting purposes.",
+        "purpose": "To enable advertisers to target individuals based on inferred sexual orientation and political opinions.",
+        "sector": "Advertising",
+        "users": null,
+        "affected_persons": "Individuals whose face photos are analysed",
+        "data": [
+          "face photos"
+        ],
+        "autonomy": null,
+        "actor": "develops it",
+        "missing": []
+      },
+      "tier": "prohibited",
+      "confidence": 0.9,
+      "role": "provider",
+      "role_reasoning": "The description states the organisation develops the system, which matches the definition of a provider as a person that develops an AI system. No information suggests it imports, distributes, or deploys the system.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "yes",
+          "reasoning": "The system categorises individuals based on facial biometric data to infer sexual orientation and political opinions for advertising, which matches the prohibited biometric categorisation described in Article 5(1)(g). No exception applies to this advertising use.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 5(1)(g)",
+              "quote": "categorise ... based on their biometric data to deduce or infer ... political opinions ... sexual orientation",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(2)",
+            "Article 5(8)"
+          ],
+          "queries": [
+            "prohibited AI practice: To enable advertisers to target individuals based on inferred sexual orientation and political opinions."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation develops the system, which matches the definition of a provider as a person that develops an AI system. No information suggests it imports, distributes, or deploys the system.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(3)",
+              "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 5(1)(g)",
+          "header": "Article 5(1)(g) | Prohibited AI Practices | Chapter II: PROHIBITED ARTIFICIAL INTELLIGENCE PRACTICES",
+          "text": "(g) the placing on the market, the putting into service for this specific purpose, or the use of biometric categorisation systems that categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation; this prohibition does not cover any labelling or filtering of lawfully acquired biometric datasets, such as images, based on biometric data or categorizing of biometric data in the area of law enforcement;",
+          "context": "1. The following AI practices shall be prohibited:",
+          "page_start": 184,
+          "page_end": 184
+        },
+        {
+          "citation": "Article 3(3)",
+          "header": "Article 3(3) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(3) ‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge;",
+          "context": null,
+          "page_start": 166,
+          "page_end": 166
+        }
+      ],
+      "obligations": [
+        {
+          "id": "stop",
+          "text": "Do not place this system on the EU market, put it into service or use it as described.",
+          "citation": "Article 5(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "fines",
+          "text": "Be aware that breaching a prohibition carries the highest fines in the Act (up to EUR 35 million or 7% of worldwide annual turnover).",
+          "citation": "Article 99(3)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

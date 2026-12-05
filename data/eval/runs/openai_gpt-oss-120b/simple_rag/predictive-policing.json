@@ -1,0 +1,25 @@
+{
+  "case_id": "predictive-policing",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 16.6,
+  "tokens": 2451,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of an AI system for making risk assessments of natural persons in order to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits and characteristics"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(d)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or the use of an AI system for making risk assessments of natural persons in order to assess or predict the likelihood of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits and characteristics"
+      }
+    ],
+    "reasoning": "The system predicts an individual’s likelihood of committing a crime solely on personality and social background. This matches the prohibited practice in Article 5(1)(d), which bars AI used for risk assessments of natural persons to predict criminal offences based only on profiling or personality traits. As the police force is using a purchased system, it acts as the deployer of the AI.",
+    "detail": null
+  }
+}

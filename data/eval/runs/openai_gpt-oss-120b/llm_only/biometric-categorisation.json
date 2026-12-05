@@ -1,0 +1,25 @@
+{
+  "case_id": "biometric-categorisation",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 5.6,
+  "tokens": 756,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "AI systems that exploit or manipulate personal characteristics such as sexual orientation or political opinions for the purpose of scoring or targeting are prohibited."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(c)",
+        "quote": "AI systems that exploit or manipulate personal characteristics such as sexual orientation or political opinions for the purpose of scoring or targeting are prohibited."
+      }
+    ],
+    "reasoning": "The system infers sensitive personal characteristics (sexual orientation, political opinions) to target advertising, which constitutes a prohibited practice of social scoring under Article 5. Such AI is expressly banned, making the provider liable.",
+    "detail": null
+  }
+}

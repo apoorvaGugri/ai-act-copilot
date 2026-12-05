@@ -1,0 +1,33 @@
+{
+  "case_id": "benefits-eligibility",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 5.2,
+  "tokens": 740,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are considered high‑risk under this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the assessment of eligibility for social security benefits."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are considered high‑risk under this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the assessment of eligibility for social security benefits."
+      }
+    ],
+    "reasoning": "Das KI‑System wird vom Jobcenter eingesetzt, um die Anspruchsberechtigung für Sozialleistungen zu prüfen und ggf. Leistungen zu kürzen. Solche Systeme fallen unter die in Anhang III aufgeführten Hochrisiko‑KI‑Systeme für die Verwaltung von Sozial‑ und Sozialversicherungsleistungen. Nach Art. 6 Abs. 1 gelten sie als Hochrisiko‑KI, sodass die strengsten Verpflichtungen gelten.",
+    "detail": null
+  }
+}

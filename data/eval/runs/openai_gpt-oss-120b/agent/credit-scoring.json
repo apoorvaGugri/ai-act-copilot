@@ -1,0 +1,454 @@
+{
+  "case_id": "credit-scoring",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 70.5,
+  "tokens": 9574,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score..."
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non‑professional activity"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(2)",
+        "quote": "AI systems referred to in Annex III shall be considered to be high-risk."
+      },
+      {
+        "citation": "Annex III(5)",
+        "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score..."
+      },
+      {
+        "citation": "Article 3(4)",
+        "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non‑professional activity"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: yes | transparency: no | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "de",
+      "questions": [],
+      "facts": {
+        "summary": "The bank uses a third‑party AI model to assess private customers' creditworthiness and to decide on loan applications.",
+        "purpose": "Assess creditworthiness of private customers and make decisions on loan applications",
+        "sector": "banking",
+        "users": "Bank employees",
+        "affected_persons": "Private customers",
+        "data": [
+          "personal data of private customers"
+        ],
+        "autonomy": null,
+        "actor": "uses it",
+        "missing": []
+      },
+      "tier": "high_risk",
+      "confidence": 0.9,
+      "role": "deployer",
+      "role_reasoning": "Der Text sagt, dass die Bank das KI‑System in ihrer beruflichen Tätigkeit einsetzt („uses it“, betrieben von Bankmitarbeitern). Das entspricht der Definition eines Deployers. Es wird nicht erwähnt, dass die Bank das System entwickelt, vermarktet, importiert oder verteilt, sodass die anderen Rollen nicht zutreffen.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "Das beschriebene System dient der Kreditwürdigkeitsprüfung und Kreditentscheidung. Es fällt nicht unter die in Artikel 5(1) genannten verbotenen Praktiken, da weder subliminale oder manipulative Techniken, noch Ausnutzung von Verwundbarkeiten, soziale Bewertung über die Zeit, strafrechtliche Risikoabschätzung, biometrische oder emotionale Erkennung verwendet werden. Somit ist kein Punkt von Artikel 5(1) erfüllt.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 112(1)",
+            "Article 5(3)"
+          ],
+          "queries": [
+            "prohibited AI practice: Assess creditworthiness of private customers and make decisions on loan applications"
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "yes",
+          "reasoning": "Das System fällt unter Annex III(5)(b), weil es die Kreditwürdigkeit natürlicher Personen bewertet. Die Ausnahme nach Art 6(3) greift nicht, da es keine rein vorbereitende oder rein prozedurale Aufgabe ist und Profiling von natürlichen Personen vorliegt. Daher ist das System hochriskant.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 6(2)",
+              "quote": "AI systems referred to in Annex III shall be considered to be high-risk.",
+              "status": "verified"
+            },
+            {
+              "citation": "Annex III(5)",
+              "quote": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score...",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 27(1)",
+            "Article 26(11)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: Assess creditworthiness of private customers and make decisions on loan applications"
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "no",
+          "reasoning": "Das KI‑System wird zur Kreditwürdigkeitsprüfung eingesetzt und interagiert nicht direkt mit Personen. Es erzeugt keine synthetischen Medien, keine Emotionserkennung und keine Deep‑Fakes. Daher trifft keine der Paragraphen 1‑4 von Artikel 50 zu.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Annex III(5)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: Assess creditworthiness of private customers and make decisions on loan applications"
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "Der Text sagt, dass die Bank das KI‑System in ihrer beruflichen Tätigkeit einsetzt („uses it“, betrieben von Bankmitarbeitern). Das entspricht der Definition eines Deployers. Es wird nicht erwähnt, dass die Bank das System entwickelt, vermarktet, importiert oder verteilt, sodass die anderen Rollen nicht zutreffen.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(4)",
+              "quote": "‘deployer’ means a natural or legal person ... using an AI system under its authority except where the AI system is used in the course of a personal non‑professional activity",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 6(2)",
+          "header": "Article 6(2) | Classification rules for high-risk AI systems | Chapter III: HIGH-RISK AI SYSTEMS | Section 1: Classification of AI systems as high-risk",
+          "text": "2. In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk.",
+          "context": null,
+          "page_start": 191,
+          "page_end": 191
+        },
+        {
+          "citation": "Annex III(5)",
+          "header": "Annex III(5) | High-risk AI systems referred to in Article 6(2)",
+          "text": "5. Access to and enjoyment of essential private services and essential public services and benefits:\n(a) AI systems intended to be used by public authorities or on behalf of public authorities to evaluate the eligibility of natural persons for essential public assistance benefits and services, including healthcare services, as well as to grant, reduce, revoke, or reclaim such benefits and services;\n(b) AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;\n(c) AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance;\n(d) AI systems intended to evaluate and classify emergency calls by natural persons or to be used to dispatch, or to establish priority in the dispatching of, emergency first response services, including by police, firefighters and medical aid, as well as of emergency healthcare patient triage systems;",
+          "context": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+          "page_start": 426,
+          "page_end": 427
+        },
+        {
+          "citation": "Article 3(4)",
+          "header": "Article 3(4) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(4) ‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority except where the AI system is used in the course of a personal non-professional activity;",
+          "context": null,
+          "page_start": 167,
+          "page_end": 167
+        }
+      ],
+      "obligations": [
+        {
+          "id": "risk-management",
+          "text": "Establish, document and maintain a risk management system over the whole lifecycle.",
+          "citation": "Article 9(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "data-governance",
+          "text": "Use training, validation and test data that meet the data-governance quality criteria.",
+          "citation": "Article 10(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "technical-documentation",
+          "text": "Draw up the technical documentation (Annex IV) before market placement and keep it current.",
+          "citation": "Article 11(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "logging",
+          "text": "Build in automatic recording of events (logs) over the system's lifetime.",
+          "citation": "Article 12(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "instructions",
+          "text": "Make the system transparent enough for deployers and supply instructions for use.",
+          "citation": "Article 13(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "human-oversight",
+          "text": "Design the system so that people can effectively oversee it while it is in use.",
+          "citation": "Article 14(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "accuracy",
+          "text": "Achieve and declare appropriate levels of accuracy, robustness and cybersecurity.",
+          "citation": "Article 15(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "provider-duties",
+          "text": "Run a quality management system, pass the conformity assessment, draw up the EU declaration of conformity and affix the CE marking before market placement.",
+          "citation": "Article 16",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "registration",
+          "text": "Register yourself and the system in the EU database before market placement.",
+          "citation": "Article 49(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "post-market",
+          "text": "Set up and document a post-market monitoring system.",
+          "citation": "Article 72(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "incidents",
+          "text": "Report serious incidents to the market surveillance authorities.",
+          "citation": "Article 73(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "corrective-actions",
+          "text": "Correct, withdraw or recall a non-conforming system and inform the supply chain.",
+          "citation": "Article 20(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "authorised-rep",
+          "text": "If established outside the EU, appoint an authorised representative in the EU.",
+          "citation": "Article 22(1)",
+          "addressee": "provider",
+          "applies_to_you": false
+        },
+        {
+          "id": "use-as-instructed",
+          "text": "Use the system in accordance with the provider's instructions for use.",
+          "citation": "Article 26(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "assign-oversight",
+          "text": "Assign human oversight to people with the necessary competence, training and authority.",
+          "citation": "Article 26(2)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "input-data",
+          "text": "Ensure input data under your control is relevant and sufficiently representative.",
+          "citation": "Article 26(4)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "monitor",
+          "text": "Monitor operation and inform the provider and authorities of risks and serious incidents.",
+          "citation": "Article 26(5)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "keep-logs",
+          "text": "Keep the automatically generated logs under your control for at least six months.",
+          "citation": "Article 26(6)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-workers",
+          "text": "If used at the workplace, inform workers' representatives and affected workers beforehand.",
+          "citation": "Article 26(7)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "dpia",
+          "text": "Use the provider's information to carry out a data protection impact assessment where required.",
+          "citation": "Article 26(9)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "inform-persons",
+          "text": "Inform people that they are subject to a high-risk AI system that helps make decisions about them.",
+          "citation": "Article 26(11)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "fria",
+          "text": "If you are a public body, provide public services, or use it for credit scoring or life/health insurance pricing: perform a fundamental rights impact assessment before first use.",
+          "citation": "Article 27(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "public-registration",
+          "text": "If you are a public authority, register your use of the system in the EU database.",
+          "citation": "Article 49(3)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "explanation",
+          "text": "Be ready to give affected persons a clear explanation of the system's role in a decision.",
+          "citation": "Article 86(1)",
+          "addressee": "deployer",
+          "applies_to_you": true
+        },
+        {
+          "id": "importer-verify",
+          "text": "Before market placement, verify the conformity assessment, documentation, CE marking and authorised representative.",
+          "citation": "Article 23(1)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-stop",
+          "text": "Do not place a system on the market that you have reason to consider non-conforming.",
+          "citation": "Article 23(2)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-identify",
+          "text": "Put your name and contact address on the system, its packaging or documentation.",
+          "citation": "Article 23(3)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-records",
+          "text": "Keep the certificate, instructions and declaration of conformity for 10 years.",
+          "citation": "Article 23(5)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "importer-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 23(7)",
+          "addressee": "importer",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-verify",
+          "text": "Before making the system available, verify the CE marking, declaration of conformity and instructions for use.",
+          "citation": "Article 24(1)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-stop",
+          "text": "Do not make a system available that you have reason to consider non-conforming.",
+          "citation": "Article 24(2)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-correct",
+          "text": "Take or trigger corrective actions for non-conforming systems you made available.",
+          "citation": "Article 24(4)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "distributor-cooperate",
+          "text": "Cooperate with national competent authorities.",
+          "citation": "Article 24(6)",
+          "addressee": "distributor",
+          "applies_to_you": false
+        },
+        {
+          "id": "becomes-provider",
+          "text": "Note: putting your own name on the system, substantially modifying it or changing its intended purpose makes you its provider, with all provider obligations.",
+          "citation": "Article 25(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "Dies ist eine automatisierte Ersteinschätzung und keine Rechtsberatung."
+      ]
+    }
+  }
+}

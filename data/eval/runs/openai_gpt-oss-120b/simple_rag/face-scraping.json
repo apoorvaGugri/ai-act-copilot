@@ -1,0 +1,25 @@
+{
+  "case_id": "face-scraping",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 8.1,
+  "tokens": 1342,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(e)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(e)",
+        "quote": "the placing on the market, the putting into service for this specific purpose, or use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet"
+      }
+    ],
+    "reasoning": "The system creates a facial recognition database by untargeted scraping of facial images from the internet, which is expressly prohibited under Article 5(1)(e). The organisation is building and selling access to the database, making it a provider of the AI system.",
+    "detail": null
+  }
+}

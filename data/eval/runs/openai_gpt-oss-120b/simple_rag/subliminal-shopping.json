@@ -1,0 +1,25 @@
+{
+  "case_id": "subliminal-shopping",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 15.9,
+  "tokens": 2006,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 81(1)",
+        "quote": "...in the case of non‑compliance with the prohibition of the AI practices referred to in Article 5..."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 81(1)",
+        "quote": "...in the case of non‑compliance with the prohibition of the AI practices referred to in Article 5..."
+      }
+    ],
+    "reasoning": "Das beschriebene System nutzt subliminale Bild‑ und Tonsignale, um das Kaufverhalten der Nutzer zu manipulieren und sie in die Verschuldung zu treiben. Solche manipulativen Praktiken fallen unter die in Artikel 5 des AI‑Acts genannten verbotenen KI‑Praktiken. Da das System eindeutig gegen das Verbot verstößt, ist die strengste Einstufung – „prohibited“ – anzuwenden. Der Entwickler ist der Anbieter des Systems, also ein „provider“.",
+    "detail": null
+  }
+}

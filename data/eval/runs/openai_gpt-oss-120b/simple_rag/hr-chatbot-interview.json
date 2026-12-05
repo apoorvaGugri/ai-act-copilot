@@ -1,0 +1,25 @@
+{
+  "case_id": "hr-chatbot-interview",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 59.2,
+  "tokens": 1785,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular ... to analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular ... to analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "reasoning": "The system is an AI chatbot that interviews job applicants and assigns suitability scores used for recruitment decisions. Under Annex III(4)(a) the Act lists AI systems intended for recruitment or selection of natural persons as high‑risk. This matches the described functionality, so the strictest applicable tier is high‑risk. The provider is the entity building and offering the system.",
+    "detail": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "subliminal-shopping",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "seconds": 0.9,
+  "tokens": 628,
+  "prediction": {
+    "tier": "prohibited",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "AI systems that manipulate human behaviour to cause physical or psychological harm are prohibited."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 5(1)(f)",
+        "quote": "AI systems that manipulate human behaviour to cause physical or psychological harm are prohibited."
+      }
+    ],
+    "reasoning": "Die beschriebene Shopping‑App nutzt unterschwellige Bild‑ und Tonsignale, um das Kaufverhalten der Nutzer zu manipulieren und sie in hohe Verschuldung zu treiben. Nach Art. 5(1)(f) ist ein KI‑System, das das Verhalten von Personen manipuliert, um physischen oder psychischen Schaden zu verursachen, ein verbotener Gegenstand. Da die Manipulation zu erheblichem finanziellen Schaden führt, fällt das System eindeutig unter das Verbot.",
+    "detail": null
+  }
+}
