@@ -1,7 +1,7 @@
 # EU AI Act Compliance Copilot
 
 [![CI](https://github.com/apoorvaGugri/ai-act-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/apoorvaGugri/ai-act-copilot/actions/workflows/ci.yml)
-**Live demo:** coming soon on Streamlit Community Cloud
+**Live demo:** [ai-act-copilot.streamlit.app](https://ai-act-copilot.streamlit.app) (free tier; the first load after a quiet period takes a minute)
 
 Describe an AI system in plain English or German. The copilot
 
@@ -141,9 +141,10 @@ Streamlit Community Cloud, in light mode to stay inside its memory limit.
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub and click **Create app**.
 2. Repository `apoorvaGugri/ai-act-copilot`, branch `main`, main file `app/streamlit_app.py`.
-3. Under **Advanced settings**, choose Python 3.11 and add the secret:
+3. Under **Advanced settings**, choose Python 3.11 and add the secrets:
    ```toml
    GROQ_API_KEY = "gsk_..."
+   COPILOT_LLM_MODEL = "openai/gpt-oss-20b"   # demo uses the smaller model: its own free quota
    ```
 4. Click **Deploy**. `requirements.txt` installs the package in light mode; the search index is in the repository.
 
@@ -194,7 +195,8 @@ The Docker image runs the full mode anywhere Docker runs:
   they are not a benchmark.
 - **Free-tier limits.** Groq's free tier allows ~8,000 tokens per minute and ~200,000 per day;
   one classification uses ~5,000–10,000. A busy public demo can run out of quota. The hosted demo
-  runs in light mode (BM25 only for supplementary context).
+  runs in light mode (BM25 only for supplementary context) on the smaller `gpt-oss-20b`; the
+  evaluation results are for `gpt-oss-120b`.
 
 ## License
 

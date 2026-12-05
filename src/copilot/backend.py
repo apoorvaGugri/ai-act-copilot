@@ -22,6 +22,10 @@ from copilot.documents import DocumentKind
 class BackendError(RuntimeError):
     """The analysis failed; the message is safe to show to the user."""
 
+    def __init__(self, message: str, quota: bool = False):
+        super().__init__(message)
+        self.quota = quota  # True if the free LLM quota is used up
+
 
 class Backend(Protocol):
     model: str
@@ -49,10 +53,12 @@ class LocalBackend:
         self.model = self._copilot.settings.llm_model
 
     def classify(self, description, language, answers=None, allow_assumptions=False):  # type: ignore[no-untyped-def]
-        from copilot.agent.llm import LLMError
+        from copilot.agent.llm import LLMError, RateLimitError
 
         try:
             return self._copilot.run(description, language, answers, allow_assumptions)
+        except RateLimitError as err:
+            raise BackendError(str(err), quota=True) from err
         except LLMError as err:
             raise BackendError(str(err)) from err
 
@@ -91,7 +97,9 @@ class HttpBackend:
                 detail = response.json().get("detail", response.text)
             except ValueError:
                 detail = response.text
-            raise BackendError(f"API error {response.status_code}: {detail}")
+            raise BackendError(
+                f"API error {response.status_code}: {detail}", quota=response.status_code == 429
+            )
         return response.json()
 
     def classify(self, description, language, answers=None, allow_assumptions=False):  # type: ignore[no-untyped-def]

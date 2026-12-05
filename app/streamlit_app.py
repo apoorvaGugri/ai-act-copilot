@@ -105,7 +105,7 @@ def analyse(answers: dict[str, str] | None = None, allow_assumptions: bool = Fal
     except BackendError as err:
         # Kept in session state so the message survives st.rerun().
         st.session_state.result = None
-        st.session_state.error = t("ui.error", lang, error=err)
+        st.session_state.error = t("ui.quota", lang) if err.quota else t("ui.error", lang, error=err)
 
 
 # --------------------------------------------------------------------------

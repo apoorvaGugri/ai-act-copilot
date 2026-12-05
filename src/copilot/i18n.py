@@ -269,6 +269,10 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "de": "Bitte beschreiben Sie das System in mindestens einem Satz.",
     },
     "ui.language": {"en": "Language", "de": "Sprache"},
+    "ui.quota": {
+        "en": "The free language-model quota of this demo is used up for the moment. Please try again later, or run the copilot locally with your own free API key (see the README).",
+        "de": "Das kostenlose Kontingent des Sprachmodells für diese Demo ist im Moment aufgebraucht. Bitte versuchen Sie es später erneut oder starten Sie den Copilot lokal mit einem eigenen kostenlosen API-Schlüssel (siehe README).",
+    },
     "ui.other_language": {
         "en": "This result was generated in German. Run the analysis again to get it in English.",
         "de": "Dieses Ergebnis wurde auf Englisch erstellt. Starten Sie die Analyse erneut, um es auf Deutsch zu erhalten.",
