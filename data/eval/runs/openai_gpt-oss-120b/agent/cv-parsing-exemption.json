@@ -1,0 +1,217 @@
+{
+  "case_id": "cv-parsing-exemption",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 68.4,
+  "tokens": 8946,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons..."
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons..."
+      },
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: no | transparency: no | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The tool converts uploaded PDF CVs into a structured text format for recruiters.",
+        "purpose": "To transform candidate CVs into structured text that recruiters can read and use for hiring processes.",
+        "sector": "Human Resources",
+        "users": "Recruiters",
+        "affected_persons": "Job candidates whose CVs are uploaded",
+        "data": [
+          "PDF CVs",
+          "personal data contained in CVs"
+        ],
+        "autonomy": "Outputs are reviewed by a person",
+        "actor": "develops it",
+        "missing": []
+      },
+      "tier": "minimal_risk",
+      "confidence": 0.9,
+      "role": "provider",
+      "role_reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system or places it on the market under its own name.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The system only converts CV PDFs into structured text for recruiters and does not employ subliminal, manipulative, vulnerability‑exploiting, social‑scoring, risk‑assessment, facial‑recognition, emotion‑inference, biometric‑categorisation, or real‑time identification techniques covered by any point of Article 5(1). Therefore none of the prohibited practices apply.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(8)",
+            "Article 5(2)"
+          ],
+          "queries": [
+            "prohibited AI practice: To transform candidate CVs into structured text that recruiters can read and use for hiring processes."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "no",
+          "reasoning": "The system matches Annex III(4)(a) as it is used for recruitment, but it only performs a narrow procedural/preparatory task of converting CVs to structured text and does not profile natural persons, so the exemption in Article 6(3) applies.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Annex III(4)",
+              "quote": "AI systems intended to be used for the recruitment or selection of natural persons...",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 13(2)",
+            "Article 14(1)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To transform candidate CVs into structured text that recruiters can read and use for hiring processes."
+          ],
+          "grounded": true,
+          "exemption_6_3": true,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "no",
+          "reasoning": "The system only extracts and structures existing CV text; it does not interact directly, generate synthetic content, perform emotion or biometric analysis, nor create deep‑fakes or public‑interest text. Therefore none of Articles 50(1)‑(4) apply.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 50(6)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To transform candidate CVs into structured text that recruiters can read and use for hiring processes."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation develops the system. Under Article 3(3) a provider is a person that develops an AI system or places it on the market under its own name.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(3)",
+              "quote": "‘provider’ means ... that develops an AI system ... and places it on the market or puts the AI system into service under its own name",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Annex III(4)",
+          "header": "Annex III(4) | High-risk AI systems referred to in Article 6(2)",
+          "text": "4. Employment, workers management and access to self-employment:\n(a) AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;\n(b) AI systems intended to be used to make decisions affecting terms of work-related relationships, the promotion or termination of work-related contractual relationships, to allocate tasks based on individual behaviour or personal traits or characteristics or to monitor and evaluate the performance and behaviour of persons in such relationships.",
+          "context": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+          "page_start": 426,
+          "page_end": 426
+        },
+        {
+          "citation": "Article 3(3)",
+          "header": "Article 3(3) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(3) ‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge;",
+          "context": null,
+          "page_start": 166,
+          "page_end": 166
+        }
+      ],
+      "obligations": [
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "codes-of-conduct",
+          "text": "Optional: follow a voluntary code of conduct applying high-risk requirements.",
+          "citation": "Article 95(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "document-exemption",
+          "text": "Document your assessment that the system is not high-risk before market placement.",
+          "citation": "Article 6(4)",
+          "addressee": "provider",
+          "applies_to_you": true
+        },
+        {
+          "id": "register-exemption",
+          "text": "Register the system in the EU database even though you assessed it as not high-risk.",
+          "citation": "Article 49(2)",
+          "addressee": "provider",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

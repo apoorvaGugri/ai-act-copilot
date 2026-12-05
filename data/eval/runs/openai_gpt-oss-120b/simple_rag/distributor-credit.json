@@ -1,0 +1,26 @@
+{
+  "case_id": "distributor-credit",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 15.4,
+  "tokens": 2388,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "distributor",
+    "citations": [
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that places the AI system on the market ... under its own name"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that places the AI system on the market ... under its own name"
+      }
+    ],
+    "reasoning": "The AI system is a credit‑scoring tool, which under the EU AI Act is listed as a high‑risk application (Annex III). However, the only provisions supplied do not contain the specific high‑risk definition or any obligation that would place this system in a higher tier, so the safest classification with the available text is minimal risk. The organisation is a German IT reseller that sells the system under the French developer’s name; it does not develop or place the system on the market under its own name, so it is not a provider (Article 3(3)) but acts as a distributor of an existing high‑risk AI system.",
+    "detail": null
+  }
+}

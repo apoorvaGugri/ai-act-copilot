@@ -1,0 +1,26 @@
+{
+  "case_id": "grid-safety",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 15.7,
+  "tokens": 2031,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended to be used as safety components in the management and operation of ... electricity"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended to be used as safety components in the management and operation of ... electricity"
+      }
+    ],
+    "reasoning": "The AI component is intended to be used as a safety component in the management and operation of the electricity supply, which falls under critical infrastructure. Annex III(2) lists such systems as high‑risk AI systems under Article 6(2). As the organisation develops the component, it is acting as the AI provider.",
+    "detail": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "asylum-assessment",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 17.7,
+  "tokens": 2224,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "[Annex III(7)]",
+        "quote": "AI systems intended to be used by or on behalf of competent public authorities ... to assist competent public authorities for the examination of applications for asylum ... and ... assessments of the reliability of evidence"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "[Annex III(7)]",
+        "quote": "AI systems intended to be used by or on behalf of competent public authorities ... to assist competent public authorities for the examination of applications for asylum ... and ... assessments of the reliability of evidence"
+      }
+    ],
+    "reasoning": "Der beschriebene Einsatz eines KI‑Systems zur Unterstützung von Sachbearbeitern bei der Prüfung von Asylanträgen und zur Bewertung der Glaubwürdigkeit von Angaben fällt unter die in Anhang III(7) aufgeführten Hochrisiko‑KI‑Systeme. Dort wird ausdrücklich KI‑Systeme genannt, die von öffentlichen Behörden zur Unterstützung bei der Prüfung von Asylanträgen und zur Bewertung der Zuverlässigkeit von Beweismitteln eingesetzt werden. Da das Bundesamt das System nutzt, ist es der Deploy‑er (Nutzer) des KI‑Systems.",
+    "detail": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "importer-cv",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 1.1,
+  "tokens": 706,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "importer",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended to assist in recruitment, selection or evaluation of persons for employment purposes."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations."
+      },
+      {
+        "citation": "Article 3(2)",
+        "quote": "An importer is a natural or legal person established in the Union who places a product from a third country on the Union market."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems intended to assist in recruitment, selection or evaluation of persons for employment purposes."
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations."
+      },
+      {
+        "citation": "Article 3(2)",
+        "quote": "An importer is a natural or legal person established in the Union who places a product from a third country on the Union market."
+      }
+    ],
+    "reasoning": "The system is a CV‑screening tool, which falls under the high‑risk AI systems listed in Annex III (AI‑based recruitment). Under Article 6(1) any system listed in Annex III is classified as high‑risk. The organisation imports the system from a non‑EU provider and places it on the EU market, so its role is that of an importer as defined in Article 3(2).",
+    "detail": null
+  }
+}

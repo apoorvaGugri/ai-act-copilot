@@ -1,0 +1,34 @@
+{
+  "case_id": "grid-safety",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 4.3,
+  "tokens": 645,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations of this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the management and operation of electricity supply and distribution networks."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are subject to the high‑risk obligations of this Regulation."
+      },
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems used for the management and operation of electricity supply and distribution networks."
+      }
+    ],
+    "reasoning": "The system is an AI‑based safety component for load‑balancing in a regional electricity grid, which is a critical infrastructure sector. Under Article 6(1) AI systems listed in Annex III are classified as high‑risk, and Annex III(2) specifically includes AI systems used for the management of electricity supply and distribution. Therefore the described AI component falls under the high‑risk category. As the entity developing the component, it acts as the provider of the AI system.",
+    "detail": null
+  }
+}

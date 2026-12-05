@@ -154,6 +154,10 @@ limit it stops at once with its own error type, which lets batch jobs save progr
   Hugging Face.
 - **Docker** bakes the index and both models into the image, so a container starts in seconds.
   It uses CPU-only PyTorch, which saves about 2 GB.
+- **Light mode for free hosting.** The ML stack is an optional extra. Without it the copilot uses
+  BM25 only and needs ~300 MB instead of ~1.5 GB, which fits Streamlit Community Cloud's free tier.
+  The legal checks don't change, because they load their provisions by citation. Hugging Face
+  moved Docker Spaces to a paid plan in 2026, which is why the demo isn't hosted there.
 - **CI** runs the tests on every push without an API key or downloads: the tests use the real
   Act text with fake models and a scripted LLM.
 

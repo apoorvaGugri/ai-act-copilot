@@ -28,7 +28,7 @@ RUN pip install torch --index-url https://download.pytorch.org/whl/cpu
 # Dependencies and package (editable, so config.ROOT points at /app).
 COPY pyproject.toml ./
 COPY src ./src
-RUN pip install -e .
+RUN pip install -e ".[ml]"
 
 COPY app ./app
 COPY scripts ./scripts

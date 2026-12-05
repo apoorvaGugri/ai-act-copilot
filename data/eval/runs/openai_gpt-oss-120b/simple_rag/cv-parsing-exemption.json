@@ -1,0 +1,26 @@
+{
+  "case_id": "cv-parsing-exemption",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 17.6,
+  "tokens": 2394,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to be used for the recruitment or selection of natural persons, in particular to ... analyse and filter job applications, and to evaluate candidates"
+      }
+    ],
+    "reasoning": "The system only converts CV PDFs into structured text and does not perform any analysis, filtering, ranking or decision‑making on candidates. Annex III(4) defines high‑risk AI for recruitment as systems that \"analyse and filter job applications, and to evaluate candidates\". Because the described tool does not carry out any of those functions, it does not fall within the high‑risk category and no prohibited practice applies. Consequently the strictest applicable tier is minimal risk.",
+    "detail": null
+  }
+}

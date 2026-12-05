@@ -1,19 +1,7 @@
----
-title: EU AI Act Compliance Copilot
-emoji: ⚖️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 8501
-pinned: false
-license: mit
-short_description: EU AI Act risk classification with verified citations
----
-
 # EU AI Act Compliance Copilot
 
 [![CI](https://github.com/apoorvaGugri/ai-act-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/apoorvaGugri/ai-act-copilot/actions/workflows/ci.yml)
-**Live demo:** coming soon on Hugging Face Spaces
+**Live demo:** coming soon on Streamlit Community Cloud
 
 Describe an AI system in plain English or German. The copilot
 
@@ -69,7 +57,7 @@ flowchart LR
 | Agent | LangGraph state machine; Pydantic-validated JSON outputs with one repair attempt; provider-agnostic OpenAI-compatible client with rate-limit handling |
 | Verification | Deterministic citation and quote matching (normalised, tolerant of ellipses and small edits) |
 | Serving | FastAPI (`/classify`, `/provisions`, `/documents`) + Streamlit UI; the UI can also run the agent in-process |
-| Delivery | Docker image with index and models baked in; GitHub Actions; Hugging Face Docker Space |
+| Delivery | Docker image with index and models baked in; GitHub Actions; Streamlit Community Cloud demo (light mode) |
 
 ## Results
 
@@ -112,7 +100,7 @@ cd ai-act-copilot
 python -m venv .venv
 source .venv/bin/activate              # Windows: .venv\Scripts\activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # optional: smaller CPU-only install
-pip install -e ".[dev]"
+pip install -e ".[ml,dev]"             # without [ml]: light mode, see below
 
 cp .env.example .env                   # Windows: copy .env.example .env  -> paste your key
 python scripts/build_index.py          # parse the Act and build the index (~2 min, first run downloads models)
@@ -134,17 +122,33 @@ Configuration is read from `.env` or environment variables: `GROQ_API_KEY`, and 
 `COPILOT_LLM_MODEL`, `COPILOT_LLM_BASE_URL` (any OpenAI-compatible endpoint, e.g. a local Ollama),
 `COPILOT_EMBED_MODEL`, `COPILOT_RERANK_MODEL`, `COPILOT_RERANK_MODE`.
 
-## Deploy on Hugging Face Spaces
+## Full mode and light mode
 
-1. Create a Space: **New Space** → SDK **Docker** → **Blank** → hardware **CPU basic (free)**.
-2. In the Space **Settings → Variables and secrets**, add the secret `GROQ_API_KEY`.
-3. Push this repository to the Space (use a Hugging Face access token with write access as the password):
-   ```bash
-   git remote add space https://huggingface.co/spaces/YOUR-HF-USERNAME/ai-act-copilot
-   git push space main
+| | Full mode | Light mode |
+|---|---|---|
+| Install | `pip install -e ".[ml]"` | `pip install -e .` |
+| Supplementary retrieval | BM25 + multilingual embeddings + reranker | BM25 only |
+| Memory | ~1.5 GB (PyTorch and two models) | ~300 MB |
+| Used by | local development, Docker, evaluation | the free hosted demo |
+
+Light mode switches on automatically when `sentence-transformers` is not installed. The legal checks
+themselves are unaffected: they load their decisive provisions by citation in both modes.
+
+## Deploy the demo (Streamlit Community Cloud, free)
+
+Hugging Face now requires a paid plan for Docker and Gradio Spaces, so the free demo runs on
+Streamlit Community Cloud, in light mode to stay inside its memory limit.
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub and click **Create app**.
+2. Repository `apoorvaGugri/ai-act-copilot`, branch `main`, main file `app/streamlit_app.py`.
+3. Under **Advanced settings**, choose Python 3.11 and add the secret:
+   ```toml
+   GROQ_API_KEY = "gsk_..."
    ```
-4. The Space builds the Docker image (about 10 minutes; the index and models are built in) and starts the app.
-   The YAML block at the top of this README configures the Space.
+4. Click **Deploy**. `requirements.txt` installs the package in light mode; the search index is in the repository.
+
+The Docker image runs the full mode anywhere Docker runs:
+`docker build -t ai-act-copilot . && docker run -p 8501:8501 -e GROQ_API_KEY=... ai-act-copilot`
 
 ## Project structure
 
@@ -163,10 +167,11 @@ Configuration is read from `.env` or environment variables: `GROQ_API_KEY`, and 
 │   └── documents.py            model card and compliance report (Markdown)
 ├── scripts/                    build_index, search, classify, eval_retrieval, run_eval, report_eval
 ├── data/raw/ai_act_en.txt      text of the Act (bundled fallback for the PDF)
+├── data/processed/             search index (chunks + embeddings, ~3 MB)
 ├── data/eval/                  labelled cases, retrieval queries, saved runs, results
 ├── tests/                      unit and integration tests (no network, fake models)
 ├── docs/design-decisions.md    design choices and trade-offs
-└── Dockerfile, .github/workflows/ci.yml
+└── Dockerfile, requirements.txt, .github/workflows/ci.yml
 ```
 
 ## Limitations
@@ -188,7 +193,8 @@ Configuration is read from `.env` or environment variables: `GROQ_API_KEY`, and 
 - **Small evaluation set.** 30 cases labelled by the author. They show where each design helps;
   they are not a benchmark.
 - **Free-tier limits.** Groq's free tier allows ~8,000 tokens per minute and ~200,000 per day;
-  one classification uses ~5,000–10,000. A busy public demo can run out of quota.
+  one classification uses ~5,000–10,000. A busy public demo can run out of quota. The hosted demo
+  runs in light mode (BM25 only for supplementary context).
 
 ## License
 

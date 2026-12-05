@@ -1,0 +1,42 @@
+{
+  "case_id": "importer-cv",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 13.0,
+  "tokens": 1715,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "importer",
+    "citations": [
+      {
+        "citation": "Article 74(1)",
+        "quote": "any reference to a product under Regulation (EU) 2019/1020 shall be understood as including all AI systems falling within the scope of this Regulation."
+      },
+      {
+        "citation": "Article 74(6)",
+        "quote": "For high-risk AI systems placed on the market, put into service, or used by financial institutions... the market surveillance authority... shall be the relevant national authority."
+      },
+      {
+        "citation": "Article 74(12)",
+        "quote": "the market surveillance authorities shall be granted full access by providers to the documentation as well as the training, validation and testing data sets used for the development of high-risk AI systems."
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 74(1)",
+        "quote": "any reference to a product under Regulation (EU) 2019/1020 shall be understood as including all AI systems falling within the scope of this Regulation."
+      },
+      {
+        "citation": "Article 74(6)",
+        "quote": "For high-risk AI systems placed on the market, put into service, or used by financial institutions... the market surveillance authority... shall be the relevant national authority."
+      },
+      {
+        "citation": "Article 74(12)",
+        "quote": "the market surveillance authorities shall be granted full access by providers to the documentation as well as the training, validation and testing data sets used for the development of high-risk AI systems."
+      }
+    ],
+    "reasoning": "The CV‑screening system is a high‑risk AI system under Annex III (employment and recruitment). As an EU company that imports the system from a non‑EU provider and places it on the EU market, it falls under the market‑surveillance provisions for high‑risk AI systems. Article 74(1) incorporates Regulation (EU) 2019/1020 for AI systems, and Article 74(6) specifies that high‑risk AI systems placed on the market are subject to market‑surveillance authority oversight. The importer must ensure compliance and provide documentation to authorities (Article 74(12)).",
+    "detail": null
+  }
+}

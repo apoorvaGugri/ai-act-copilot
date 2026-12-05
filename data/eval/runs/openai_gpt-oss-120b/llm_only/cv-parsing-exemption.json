@@ -1,0 +1,26 @@
+{
+  "case_id": "cv-parsing-exemption",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 4.7,
+  "tokens": 895,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Annex I(1)(c)",
+        "quote": "AI systems intended to be used for recruitment and selection of natural persons, including evaluation or ranking of candidates"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex I(1)(c)",
+        "quote": "AI systems intended to be used for recruitment and selection of natural persons, including evaluation or ranking of candidates"
+      }
+    ],
+    "reasoning": "The tool only transforms CV documents into structured text and does not perform any assessment, scoring, ranking or decision‑making on candidates. Therefore it does not fall within the high‑risk categories listed in Annex I (e.g., recruitment and selection systems that evaluate or rank applicants) and it is not a prohibited practice under Article 5. No specific transparency obligations of Article 50 apply, so the system is classified as minimal risk. The organisation that develops the tool is the AI provider.",
+    "detail": null
+  }
+}

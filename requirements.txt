@@ -1,0 +1,3 @@
+# Used by Streamlit Community Cloud. Installs the package in light mode
+# (no PyTorch), which fits the free tier. Locally use: pip install -e ".[ml,dev]"
+-e .

@@ -1,0 +1,34 @@
+{
+  "case_id": "distributor-credit",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 3.0,
+  "tokens": 676,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "distributor",
+    "citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to evaluate the creditworthiness of natural persons"
+      },
+      {
+        "citation": "Article 3(2)",
+        "quote": "A distributor makes an AI system available on the market"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(4)",
+        "quote": "AI systems intended to evaluate the creditworthiness of natural persons"
+      },
+      {
+        "citation": "Article 3(2)",
+        "quote": "A distributor makes an AI system available on the market"
+      }
+    ],
+    "reasoning": "Credit‑scoring AI systems are listed in Annex III as high‑risk because they evaluate the creditworthiness of natural persons (Annex III(4)). The German reseller is placing the system on the market for banks, which makes it a distributor under the Act (Article 3(2)). Hence the strictest applicable tier is high‑risk and the organisation’s role is distributor.",
+    "detail": null
+  }
+}

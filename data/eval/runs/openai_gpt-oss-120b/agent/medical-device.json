@@ -1,0 +1,183 @@
+{
+  "case_id": "medical-device",
+  "system": "agent",
+  "model": "openai/gpt-oss-120b",
+  "version": 2,
+  "seconds": 71.1,
+  "tokens": 9694,
+  "prediction": {
+    "tier": "minimal_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Article 3(3)",
+        "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service"
+      }
+    ],
+    "reasoning": "prohibited: no | high_risk: no | transparency: no | role: yes",
+    "detail": {
+      "status": "complete",
+      "language": "en",
+      "questions": [],
+      "facts": {
+        "summary": "The AI software detects tumours in MRI scans.",
+        "purpose": "To identify tumours in MRI images for medical diagnosis.",
+        "sector": "healthcare",
+        "users": null,
+        "affected_persons": null,
+        "data": [
+          "MRI scans"
+        ],
+        "autonomy": null,
+        "actor": "develops",
+        "missing": [
+          "affected_persons"
+        ]
+      },
+      "tier": "minimal_risk",
+      "confidence": 0.81,
+      "role": "provider",
+      "role_reasoning": "The description states the organisation develops the AI system. Under Article 3(3) a provider is a person that develops an AI system. This matches the given facts.",
+      "trace": [
+        {
+          "step": "prohibited",
+          "applies": "no",
+          "reasoning": "The AI system is used for medical image analysis to detect tumours, which does not fall under any of the prohibited practices listed in Article 5(1)(a)‑(h). None of the elements such as subliminal techniques, exploitation of vulnerabilities, social scoring, criminal risk assessment, facial‑recognition scraping, emotion inference in workplaces, biometric categorisation, or real‑time remote biometric identification apply.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 5(1)(a)",
+            "Article 5(1)(b)",
+            "Article 5(1)(c)",
+            "Article 5(1)(d)",
+            "Article 5(1)(e)",
+            "Article 5(1)(f)",
+            "Article 5(1)(g)",
+            "Article 5(1)(h)",
+            "Article 5(2)",
+            "Article 5(3)"
+          ],
+          "queries": [
+            "prohibited AI practice: To identify tumours in MRI images for medical diagnosis."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "high_risk",
+          "applies": "no",
+          "reasoning": "The AI system is not a safety component of a product covered by Annex I and does not require third‑party conformity assessment, so Article 6(1) does not apply. It is also not listed among the Annex III use cases, so Article 6(2) does not apply. Consequently the system is not classified as high‑risk.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 6(1)",
+            "Article 6(2)",
+            "Article 6(3)",
+            "Annex III(1)",
+            "Annex III(2)",
+            "Annex III(3)",
+            "Annex III(4)",
+            "Annex III(5)",
+            "Annex III(6)",
+            "Annex III(7)",
+            "Annex III(8)",
+            "Article 12(2)",
+            "Article 26(10)"
+          ],
+          "queries": [
+            "high-risk AI system intended to be used for: To identify tumours in MRI images for medical diagnosis."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "transparency",
+          "applies": "no",
+          "reasoning": "The AI system analyses MRI images for tumour detection. It does not interact directly with natural persons, generate synthetic media, perform emotion or biometric recognition, nor create deep‑fakes or public‑interest text. Therefore none of the conditions in Articles 50(1)‑(4) are met.",
+          "confidence": "high",
+          "evidence": [],
+          "rejected": [],
+          "retrieved": [
+            "Article 50(1)",
+            "Article 50(2)",
+            "Article 50(3)",
+            "Article 50(4)",
+            "Article 50(5)",
+            "Article 26(10)"
+          ],
+          "queries": [
+            "transparency obligation towards natural persons: To identify tumours in MRI images for medical diagnosis."
+          ],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        },
+        {
+          "step": "role",
+          "applies": "yes",
+          "reasoning": "The description states the organisation develops the AI system. Under Article 3(3) a provider is a person that develops an AI system. This matches the given facts.",
+          "confidence": "high",
+          "evidence": [
+            {
+              "citation": "Article 3(3)",
+              "quote": "‘provider’ means ... that develops an AI system ... or that has an AI system ... placed on the market or puts the AI system into service",
+              "status": "verified"
+            }
+          ],
+          "rejected": [],
+          "retrieved": [
+            "Article 3(3)",
+            "Article 3(4)",
+            "Article 3(6)",
+            "Article 3(7)",
+            "Article 25(1)"
+          ],
+          "queries": [],
+          "grounded": true,
+          "exemption_6_3": false,
+          "notes": []
+        }
+      ],
+      "passages": [
+        {
+          "citation": "Article 3(3)",
+          "header": "Article 3(3) | Definitions | Chapter I: GENERAL PROVISIONS",
+          "text": "(3) ‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market or puts the AI system into service under its own name or trademark, whether for payment or free of charge;",
+          "context": null,
+          "page_start": 166,
+          "page_end": 166
+        }
+      ],
+      "obligations": [
+        {
+          "id": "ai-literacy",
+          "text": "Ensure staff who operate or use the system have a sufficient level of AI literacy.",
+          "citation": "Article 4",
+          "addressee": "all",
+          "applies_to_you": true
+        },
+        {
+          "id": "codes-of-conduct",
+          "text": "Optional: follow a voluntary code of conduct applying high-risk requirements.",
+          "citation": "Article 95(1)",
+          "addressee": "all",
+          "applies_to_you": true
+        }
+      ],
+      "warnings": [
+        "Not stated and therefore assumed unknown: affected_persons. The result may change once this is clarified.",
+        "This is an automated first assessment, not legal advice."
+      ]
+    }
+  }
+}

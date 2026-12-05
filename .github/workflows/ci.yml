@@ -15,11 +15,10 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - name: Install CPU-only PyTorch
-        run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      # The tests use the bundled Act text with fake models, so the ML stack
+      # (PyTorch) is not needed: no API key, no model downloads.
       - name: Install package
         run: pip install -e ".[dev]"
-      # Tests use the bundled Act text and fake models: no API key, no downloads.
       - name: Run tests
         run: pytest -q
 

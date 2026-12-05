@@ -72,8 +72,8 @@ class HybridRetriever:
     def __init__(
         self,
         chunks: Sequence[Chunk],
-        embedder: Embedder,
-        dense: DenseIndex,
+        embedder: Embedder | None,
+        dense: DenseIndex | None,
         reranker: Reranker | None = None,
         settings: Settings | None = None,
     ):
@@ -102,6 +102,9 @@ class HybridRetriever:
                 f"{settings.chunks_path} not found. Run: python scripts/build_index.py"
             )
         chunks = load_chunks(settings.chunks_path)
+        if not settings.use_dense:  # light mode: BM25 only, no ML stack needed
+            reranker = CrossEncoderReranker(settings.rerank_model) if use_reranker else None
+            return cls(chunks, None, None, reranker, settings)
         embedder = E5Embedder(settings.embed_model)
         dense = DenseIndex.load_or_build(
             embedder,
@@ -183,7 +186,7 @@ class HybridRetriever:
         # 1) First stage: independent candidate lists.
         bm25_hits = self._bm25.search(query, n, mask) if "bm25" in retrievers else []
         dense_hits: list[tuple[int, float]] = []
-        if "dense" in retrievers:
+        if "dense" in retrievers and self._dense is not None and self._embedder is not None:
             query_vector = self._embedder.encode_queries([query])[0]
             dense_hits = self._dense.search(query_vector, n, mask)
         bm25_rank = {doc: r for r, (doc, _) in enumerate(bm25_hits, start=1)}

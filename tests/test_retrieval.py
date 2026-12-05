@@ -129,3 +129,16 @@ def test_get_by_citation() -> None:
     assert retriever.get("article 50 (1)")[0].citation == "Article 50(1)"
     assert [c.citation for c in retriever.get("Article 5")] == ["Article 5(1)(g)"]
     assert retriever.get("Article 99") == []
+
+
+def test_light_mode_without_dense(tmp_path) -> None:  # type: ignore[no-untyped-def]
+    """Light mode loads only the chunks: no embeddings, no ML stack."""
+    from copilot.config import Settings
+    from copilot.ingest.models import save_chunks
+
+    settings = Settings(processed_dir=tmp_path, dense_mode="off", rerank_mode="off")
+    save_chunks(CHUNKS, settings.chunks_path)
+    retriever = HybridRetriever.from_disk(settings)
+    top = retriever.search("recruitment software", top_k=2)
+    assert top and all(r.dense_rank is None for r in top)
+    assert not settings.embeddings_path.exists()  # nothing was embedded

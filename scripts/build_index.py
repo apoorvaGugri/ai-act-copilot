@@ -75,7 +75,9 @@ def main() -> None:
     print(f"Saved:   {settings.chunks_path}")
 
     # 2) Embed ------------------------------------------------------------
-    if args.skip_embeddings:
+    if args.skip_embeddings or not settings.use_dense:
+        if not settings.use_dense:
+            print("Light mode (sentence-transformers not installed): BM25 only, no embeddings.")
         return
     from copilot.retrieval.dense import DenseIndex, E5Embedder
 

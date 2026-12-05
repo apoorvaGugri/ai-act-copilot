@@ -1,0 +1,26 @@
+{
+  "case_id": "medical-device",
+  "system": "simple_rag",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 14.7,
+  "tokens": 2167,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "provider",
+    "citations": [
+      {
+        "citation": "[Annex VII(4)(c)]",
+        "quote": "In addition to the application referred to in point 3, an application with a notified body of their choice shall be lodged by the provider for the assessment of the technical documentation relating to the AI system which the provider intends to place on the market or put into service"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "[Annex VII(4)(c)]",
+        "quote": "In addition to the application referred to in point 3, an application with a notified body of their choice shall be lodged by the provider for the assessment of the technical documentation relating to the AI system which the provider intends to place on the market or put into service"
+      }
+    ],
+    "reasoning": "The AI system is a medical device that detects tumours in MRI scans, which falls under the high‑risk AI systems listed in Annex I. High‑risk AI systems must undergo a conformity assessment by a notified body, as set out in the conformity‑assessment provisions of Annex VII. The provider must lodge an application with a notified body for assessment of the technical documentation and quality‑management system, confirming its role as the provider of the system.",
+    "detail": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "asylum-assessment",
+  "system": "llm_only",
+  "model": "openai/gpt-oss-120b",
+  "version": 1,
+  "seconds": 1.3,
+  "tokens": 817,
+  "prediction": {
+    "tier": "high_risk",
+    "role": "deployer",
+    "citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the evaluation of the reliability of evidence in judicial or administrative procedures"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are high‑risk systems"
+      }
+    ],
+    "raw_citations": [
+      {
+        "citation": "Annex III(2)",
+        "quote": "AI systems for the evaluation of the reliability of evidence in judicial or administrative procedures"
+      },
+      {
+        "citation": "Article 6(1)",
+        "quote": "AI systems listed in Annex III are high‑risk systems"
+      }
+    ],
+    "reasoning": "Das beschriebene KI‑System unterstützt die Prüfung von Asylanträgen und bewertet die Glaubwürdigkeit von Angaben. Da es in einem verwaltungsrechtlichen Verfahren eingesetzt wird und Entscheidungen über Grundrechte (Asyl) beeinflusst, fällt es unter die in Anhang III genannten Hochrisiko‑KI‑Systeme für die Bewertung der Zuverlässigkeit von Beweismitteln in verwaltungsrechtlichen Verfahren. Nach Art. 6 Abs. 1 ist jedes System, das in Anhang III aufgeführt ist, ein Hochrisiko‑KI‑System. Das Bundesamt nutzt das gekaufte System, also ist es der „Deployer“ des KI‑Systems.",
+    "detail": null
+  }
+}

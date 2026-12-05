@@ -8,13 +8,27 @@ Docker image and Hugging Face Space will be configured later.
 
 from __future__ import annotations
 
+import importlib.util
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
-# Repo root = two levels above this file (src/copilot/config.py). Requires an
-# editable install (pip install -e .); COPILOT_ROOT overrides it otherwise.
-ROOT = Path(os.environ.get("COPILOT_ROOT") or Path(__file__).resolve().parents[2])
+def _find_root() -> Path:
+    """Repo root: COPILOT_ROOT if set, else two levels above this file
+    (editable install), else the working directory (e.g. a cloud host that
+    installs the package normally and runs the app from the repo)."""
+    if os.environ.get("COPILOT_ROOT"):
+        return Path(os.environ["COPILOT_ROOT"])
+    source_root = Path(__file__).resolve().parents[2]
+    return source_root if (source_root / "data").is_dir() else Path.cwd()
+
+
+ROOT = _find_root()
+
+# The ML stack (sentence-transformers + PyTorch) is optional: without it the
+# copilot runs in "light mode" (BM25 only, no reranker), which fits free
+# hosting with ~1 GB of memory. Install it with: pip install -e ".[ml]"
+ML_AVAILABLE = importlib.util.find_spec("sentence_transformers") is not None
 
 
 def _load_dotenv(path: Path) -> None:
@@ -98,7 +112,16 @@ class Settings:
     #   "replace" - its score alone decides the final order
     #   "fuse"    - its ranking is a third vote next to BM25 and dense
     #   "off"     - no reranking
-    rerank_mode: str = field(default_factory=lambda: _env("RERANK_MODE", "replace"))
+    rerank_mode: str = field(
+        default_factory=lambda: _env("RERANK_MODE", "replace" if ML_AVAILABLE else "off")
+    )
+    # Dense (embedding) retrieval: "on", "off", or "auto" = on if the ML
+    # stack is installed.
+    dense_mode: str = field(default_factory=lambda: _env("DENSE", "auto"))
+
+    @property
+    def use_dense(self) -> bool:
+        return self.dense_mode == "on" or (self.dense_mode == "auto" and ML_AVAILABLE)
     top_k: int = 5  # final results returned
 
     # --- Derived paths ---------------------------------------------------
