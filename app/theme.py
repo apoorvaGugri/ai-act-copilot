@@ -154,7 +154,9 @@ CSS = f"""
   margin-left: 13px;
   padding: 0 0 1.4rem 1.6rem;
 }}
-[class*="st-key-step-"]:last-of-type {{ border-left-color: transparent; }}
+/* No line below the last node. (":last-of-type" can't be used: Streamlit
+   wraps every container in its own element, so each one is "last".) */
+[class*="st-key-step-"][class*="-last"] {{ border-left-color: transparent; }}
 .step-head {{ position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; }}
 .step-n {{
   position: absolute;

@@ -130,7 +130,8 @@ def show_evidence(e: Evidence, result: AgentResult) -> None:
 
 def show_step(number: int, step: StepResult, result: AgentResult) -> None:
     """One node of the reasoning timeline (the container key draws the line)."""
-    with st.container(key=f"step-{number}"):
+    last = number == len(result.trace)
+    with st.container(key=f"step-{number}{'-last' if last else ''}"):
         st.markdown(theme.step_header(number, step, result, LANG), unsafe_allow_html=True)
         for e in step.evidence:
             show_evidence(e, result)
