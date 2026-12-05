@@ -15,25 +15,26 @@ kept in ``st.session_state``.
 from __future__ import annotations
 
 import streamlit as st
+import theme
 
 from copilot.agent.schemas import AgentResult, Evidence, Passage, StepResult
 from copilot.backend import Backend, BackendError, make_backend
 from copilot.documents import filename
 from copilot.i18n import t
 
-st.set_page_config(page_title="EU AI Act Compliance Copilot", page_icon="⚖️", layout="wide")
+st.set_page_config(page_title="EU AI Act Compliance Copilot", page_icon="⚖️", layout="centered")
+st.markdown(theme.CSS, unsafe_allow_html=True)
 
 LANGUAGES = {"en": "EN", "de": "DE"}
 LANG = "en"  # set at the top of main() from the language switch
 
-TIER_COLOURS = {
-    "prohibited": "#B42318",
-    "high_risk": "#B54708",
-    "limited_risk": "#175CD3",
-    "minimal_risk": "#067647",
+# Colour of a citation's verification status (Streamlit markdown colours).
+STATUS_COLOURS = {
+    "verified": "green",
+    "quote_mismatch": "orange",
+    "not_in_context": "red",
+    "unknown_citation": "red",
 }
-ANSWER_ICONS = {"yes": "🔴", "no": "🟢", "unclear": "🟡"}
-STATUS_ICONS = {"verified": "✅", "quote_mismatch": "⚠️", "not_in_context": "❌", "unknown_citation": "❌"}
 
 EXAMPLES_DE = {
     "Bewerberauswahl (Betreiber)": "Unsere Personalabteilung nutzt eine gekaufte Software, die eingehende Lebensläufe bewertet und die Bewerber mit der niedrigsten Punktzahl automatisch ablehnt.",
@@ -114,43 +115,34 @@ def analyse(answers: dict[str, str] | None = None, allow_assumptions: bool = Fal
 def show_passages(passages: list[Passage] | list[dict]) -> None:
     for item in passages:
         p = item if isinstance(item, Passage) else Passage.model_validate(item)
-        if p.context:
-            st.markdown(f"*{p.context}*")
-        st.markdown("\n".join(f"> {row}" for row in p.text.splitlines()))
-        st.caption(t("ui.page", LANG, start=p.page_start, end=p.page_end))
+        page = t("ui.page", LANG, start=p.page_start, end=p.page_end)
+        st.markdown(theme.law(p.text, p.context, page), unsafe_allow_html=True)
 
 
 def show_evidence(e: Evidence, result: AgentResult) -> None:
-    """A citation as an expander that opens onto the source passage."""
-    label = f"{STATUS_ICONS[e.status]} {e.citation} · {t('status.' + e.status, LANG)}"
+    """A citation that opens onto its quote and the full source passage."""
+    label = f"**{e.citation}** :{STATUS_COLOURS[e.status]}[{t('status.' + e.status, LANG)}]"
     with st.expander(label):
-        st.markdown(f'**"{e.quote}"**')
-        st.divider()
+        st.markdown(theme.quote(e.quote), unsafe_allow_html=True)
         kept = [p for p in result.passages if p.citation == e.citation]
         show_passages(kept or provision(e.citation))
 
 
-def show_step(step: StepResult, result: AgentResult) -> None:
-    if step.step == "role":  # the answer is a role, not yes/no
-        icon = "👤"
-        answer = t(f"role.{result.role}", LANG) if result.role else t("ui.unknown", LANG)
-    else:
-        icon, answer = ANSWER_ICONS[step.applies], t("answer." + step.applies, LANG)
-    st.markdown(
-        f"#### {icon} {t('step.' + step.step, LANG)}: {answer} · *{t('conf.' + step.confidence, LANG)}*"
-    )
-    st.write(step.reasoning)
-    for e in step.evidence:
-        show_evidence(e, result)
-    if step.rejected:
-        removed = ", ".join(f"~~{e.citation}~~ ({t('status.' + e.status, LANG)})" for e in step.rejected)
-        st.caption(f"{t('ui.removed', LANG)}: {removed}")
-    for note in step.notes:
-        st.caption(note)
-    with st.popover(t("ui.retrieved", LANG)):
-        st.write(", ".join(step.retrieved))
-        for query in step.queries:
-            st.caption(f"search: {query}")
+def show_step(number: int, step: StepResult, result: AgentResult) -> None:
+    """One node of the reasoning timeline (the container key draws the line)."""
+    with st.container(key=f"step-{number}"):
+        st.markdown(theme.step_header(number, step, result, LANG), unsafe_allow_html=True)
+        for e in step.evidence:
+            show_evidence(e, result)
+        if step.rejected:
+            removed = ", ".join(f"~~{e.citation}~~ ({t('status.' + e.status, LANG)})" for e in step.rejected)
+            st.caption(f"{t('ui.removed', LANG)}: {removed}")
+        for note in step.notes:
+            st.caption(note)
+        with st.popover(t("ui.retrieved", LANG)):
+            st.write(", ".join(step.retrieved))
+            for query in step.queries:
+                st.caption(f"search: {query}")
 
 
 def show_checklist(result: AgentResult) -> None:
@@ -160,7 +152,7 @@ def show_checklist(result: AgentResult) -> None:
     for o in mine:
         # Key includes the result's tier and role, so a new analysis starts unticked.
         key = f"check-{result.tier}-{result.role}-{o.id}"
-        done += st.checkbox(f"{o.text} **({o.citation})**", key=key)
+        done += st.checkbox(f"{o.text} ({o.citation})", key=key)
     if mine:
         st.progress(done / len(mine), text=t("ui.progress", LANG, done=done, total=len(mine)))
     if others:
@@ -181,8 +173,7 @@ def show_facts(result: AgentResult) -> None:
         t("card.data", LANG): ", ".join(facts.data) or None,
         t("card.oversight", LANG): facts.autonomy,
     }
-    for name, value in rows.items():
-        st.markdown(f"**{name}:** {value or '*' + t('ui.missing', LANG) + '*'}")
+    st.markdown(theme.facts(rows, t("ui.missing", LANG)), unsafe_allow_html=True)
 
 
 def show_result(result: AgentResult) -> None:
@@ -191,34 +182,29 @@ def show_result(result: AgentResult) -> None:
         if st.button(t("ui.rerun", LANG)):
             analyse()
             st.rerun()
-    colour = TIER_COLOURS[str(result.tier)]
-    st.markdown(
-        f"<div style='background:{colour};color:white;padding:0.9rem 1.2rem;"
-        f"border-radius:0.5rem;font-size:1.4rem;font-weight:600'>"
-        f"{t('ui.tier', LANG)}: {t('tier.' + str(result.tier), LANG)}</div>",
-        unsafe_allow_html=True,
-    )
-    left, right = st.columns(2)
-    left.metric(t("ui.confidence", LANG), f"{result.confidence:.2f}")
-    right.metric(t("ui.role", LANG), t(f"role.{result.role}", LANG) if result.role else t("ui.unknown", LANG))
 
+    st.markdown(theme.verdict(result, LANG), unsafe_allow_html=True)
+
+    # Real warnings get a box; the standing disclaimer goes in the footnote.
+    disclaimer = t("warn.not_legal_advice", result.language)
     for warning in result.warnings:
-        st.warning(warning, icon="⚠️")
+        if warning != disclaimer:
+            st.warning(warning)
 
     trace, checklist, sources, facts = st.tabs(
         [t("ui.tab_trace", LANG), t("ui.tab_checklist", LANG), t("ui.tab_sources", LANG), t("ui.tab_facts", LANG)]
     )
-    note = t("ui.citation_note", LANG)  # only set in German: quotes stay in English
+    citation_note = t("ui.citation_note", LANG)  # only set in German: quotes stay in English
     with trace:
-        if note:
-            st.caption(note)
-        for step in result.trace:
-            show_step(step, result)
+        if citation_note:
+            st.markdown(theme.note(citation_note), unsafe_allow_html=True)
+        for number, step in enumerate(result.trace, start=1):
+            show_step(number, step, result)
     with checklist:
         show_checklist(result)
     with sources:
-        if note:
-            st.caption(note)
+        if citation_note:
+            st.markdown(theme.note(citation_note), unsafe_allow_html=True)
         if not result.passages:
             st.info(t("ui.no_sources", LANG))
         for p in result.passages:
@@ -242,6 +228,7 @@ def show_result(result: AgentResult) -> None:
             mime="text/markdown",
         )
     col3.button(t("ui.new", LANG), on_click=reset)
+    st.markdown(theme.footnote(t("warn.not_legal_advice", LANG)), unsafe_allow_html=True)
 
 
 def show_questions(result: AgentResult) -> None:
@@ -266,7 +253,7 @@ def main() -> None:
 
     # Language switch, top right. Changing it re-runs the script, and every
     # label is looked up again in the translations table: switching is instant.
-    title_col, lang_col = st.columns([5, 1])
+    _, lang_col = st.columns([5, 1])
     with lang_col:
         LANG = st.radio(
             "Language / Sprache",
@@ -276,8 +263,7 @@ def main() -> None:
             key="lang",
             label_visibility="collapsed",
         )
-    with title_col:
-        st.title(t("ui.title", LANG))
+    st.markdown(theme.masthead(LANG), unsafe_allow_html=True)
 
     with st.sidebar:
         st.subheader(t("ui.examples", LANG))
@@ -288,7 +274,6 @@ def main() -> None:
         st.caption(t("ui.model", LANG, model=get_backend().model))
         st.caption(t("warn.not_legal_advice", LANG))
 
-    st.write(t("ui.subtitle", LANG))
     st.text_area(t("ui.input_label", LANG), key="description", height=130, help=t("ui.input_help", LANG))
 
     if st.button(t("ui.analyse", LANG), type="primary"):

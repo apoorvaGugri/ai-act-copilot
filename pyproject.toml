@@ -14,7 +14,7 @@ dependencies = [
     "langgraph>=0.2",              # agent graph (state machine of reasoning steps)
     "fastapi>=0.110",              # REST backend
     "uvicorn>=0.29",               # ASGI server for FastAPI
-    "streamlit>=1.36",             # web frontend
+    "streamlit>=1.44",             # web frontend (st.container key)
     "requests>=2.31",              # frontend -> backend HTTP calls
 ]
 

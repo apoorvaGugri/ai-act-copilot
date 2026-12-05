@@ -269,6 +269,17 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "de": "Bitte beschreiben Sie das System in mindestens einem Satz.",
     },
     "ui.language": {"en": "Language", "de": "Sprache"},
+    "verdict.role": {"en": "You are the {role} of this system.", "de": "Sie sind {role} dieses Systems."},
+    "verdict.role_unknown": {
+        "en": "Your role could not be determined from the description.",
+        "de": "Ihre Rolle ließ sich aus der Beschreibung nicht bestimmen.",
+    },
+    "verdict.pyramid": {
+        "en": "Risk pyramid of the AI Act. This system: {tier}.",
+        "de": "Risikopyramide der KI-Verordnung. Dieses System: {tier}.",
+    },
+    "verdict.confidence": {"en": "Confidence {value}", "de": "Konfidenz {value}"},
+    "verdict.step_conf": {"en": "({level} confidence)", "de": "(Konfidenz: {level})"},
     "ui.quota": {
         "en": "The free language-model quota of this demo is used up for the moment. Please try again later, or run the copilot locally with your own free API key (see the README).",
         "de": "Das kostenlose Kontingent des Sprachmodells für diese Demo ist im Moment aufgebraucht. Bitte versuchen Sie es später erneut oder starten Sie den Copilot lokal mit einem eigenen kostenlosen API-Schlüssel (siehe README).",

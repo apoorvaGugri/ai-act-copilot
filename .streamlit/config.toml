@@ -4,5 +4,10 @@ headless = true
 [browser]
 gatherUsageStats = false
 
+# Base colours for Streamlit's own widgets; app/theme.py styles the rest.
 [theme]
-primaryColor = "#1D4ED8"
+base = "light"
+primaryColor = "#18233F"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#E7ECF4"
+textColor = "#18233F"
